@@ -1,0 +1,20 @@
+app:
+  data_dir: ./data
+  paper_only: true
+  log_level: INFO
+polymarket:
+  gamma_base_url: https://gamma-api.polymarket.com
+  clob_base_url: https://clob.polymarket.com
+  clob_ws_url: wss://ws-subscriptions-clob.polymarket.com/ws/market
+collection:
+  sports_events_query:
+    active: true
+    closed: false
+    limit: 100
+paper:
+  starting_cash: 10000.0
+  fee_rate: 0.0
+  risk:
+    max_order_notional: 250.0
+    max_position_notional: 1000.0
+    allow_short: false

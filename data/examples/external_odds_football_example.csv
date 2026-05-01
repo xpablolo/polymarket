@@ -1,0 +1,11 @@
+timestamp,event_name,home_team,away_team,start_time,sport,league,market_type,bookmaker,outcome,decimal_odds,event_id_external,source,is_live,period,line,handicap,raw_json
+2026-05-01T12:00:00Z,Arsenal vs Chelsea,Arsenal,Chelsea,2026-05-03T16:30:00Z,football,Premier League,1X2,ExampleBook,Arsenal,2.10,ex-ars-che,example,false,full_time,,,
+2026-05-01T12:00:00Z,Arsenal vs Chelsea,Arsenal,Chelsea,2026-05-03T16:30:00Z,football,Premier League,1X2,ExampleBook,Draw,3.40,ex-ars-che,example,false,full_time,,,
+2026-05-01T12:00:00Z,Arsenal vs Chelsea,Arsenal,Chelsea,2026-05-03T16:30:00Z,football,Premier League,1X2,ExampleBook,Chelsea,3.60,ex-ars-che,example,false,full_time,,,
+2026-05-01T12:05:00Z,Real Madrid vs Barcelona,Real Madrid,Barcelona,2026-05-04T19:00:00Z,football,La Liga,over_under,ExampleBook,Over,1.91,ex-rma-bar-ou,example,false,full_time,2.5,,
+2026-05-01T12:05:00Z,Real Madrid vs Barcelona,Real Madrid,Barcelona,2026-05-04T19:00:00Z,football,La Liga,over_under,ExampleBook,Under,1.95,ex-rma-bar-ou,example,false,full_time,2.5,,
+2026-05-01T12:10:00Z,Bayern Munich vs Borussia Dortmund,Bayern Munich,Borussia Dortmund,2026-05-05T18:30:00Z,football,Bundesliga,two_way,ExampleBook,Bayern Munich,1.72,ex-bay-dor,example,false,full_time,,,
+2026-05-01T12:10:00Z,Bayern Munich vs Borussia Dortmund,Bayern Munich,Borussia Dortmund,2026-05-05T18:30:00Z,football,Bundesliga,two_way,ExampleBook,Borussia Dortmund,2.18,ex-bay-dor,example,false,full_time,,,
+2026-05-01T12:15:00Z,Champions League Winner,,,2026-06-01T19:00:00Z,football,UEFA Champions League,tournament_winner,ExampleBook,Manchester City,3.20,ex-ucl-winner,example,false,tournament,,,
+2026-05-01T12:15:00Z,Champions League Winner,,,2026-06-01T19:00:00Z,football,UEFA Champions League,tournament_winner,ExampleBook,Real Madrid,4.10,ex-ucl-winner,example,false,tournament,,,
+2026-05-01T12:15:00Z,Champions League Winner,,,2026-06-01T19:00:00Z,football,UEFA Champions League,tournament_winner,ExampleBook,Bayern Munich,5.50,ex-ucl-winner,example,false,tournament,,,

@@ -1,0 +1,26 @@
+markets:
+  sports:
+    enabled: true
+    query:
+      active: true
+      closed: false
+      limit: 100
+  filters:
+    require_enable_order_book: true
+    leagues: []
+    sports: []
+  notes:
+    - Public Gamma/CLOB data only.
+    - Fill league/sport filters before running any real research collection.
+  football_aliases:
+    man city: manchester city
+    manchester city fc: manchester city
+    man utd: manchester united
+    man united: manchester united
+    real madrid cf: real madrid
+    real madrid c.f.: real madrid
+    bayern munich: bayern munich
+    fc bayern: bayern munich
+    bayern münchen: bayern munich
+    inter milan: internazionale
+    inter: internazionale

@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.DS_Store
+
+# Local research data; keep directory skeletons only.
+data/raw/*
+data/interim/*
+data/processed/*
+data/paper_trades/*
+data/reports/*
+data/parquet/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/paper_trades/.gitkeep
+!data/reports/.gitkeep
+!data/parquet/.gitkeep

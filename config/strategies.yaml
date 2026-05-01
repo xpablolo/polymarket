@@ -1,0 +1,20 @@
+strategies:
+  external_fair_value:
+    enabled: true
+    edge_threshold: 0.01
+    max_size: 5.0
+  no_arbitrage:
+    enabled: true
+  calibration_alpha:
+    enabled: false
+  event_driven:
+    enabled: false
+  market_making:
+    enabled: false
+paper:
+  starting_cash: 10000.0
+  fee_rate: 0.0
+  risk:
+    max_order_notional: 250.0
+    max_position_notional: 1000.0
+    allow_short: false

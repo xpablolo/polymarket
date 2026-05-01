@@ -1,0 +1,251 @@
+pm_market_id,pm_event_id,pm_slug,pm_question,pm_market_type,pm_outcome,pm_token_id,pm_start_time,pm_end_time,pm_best_bid,pm_best_ask,pm_mid,pm_spread,pm_depth_top,pm_liquidity,pm_volume_24h,pm_resolution_source,pm_description,pm_rules,timestamp,event_name,home_team,away_team,start_time,sport,league,external_market_type,bookmaker,external_outcome,decimal_odds,line,handicap,source,notes,manual_review_required,suggested_reason,matching_notes
+2018984,394220,epl-bre-wes-2026-05-02-bre,Will Brentford FC win on 2026-05-02?,match_winner,Yes,48512271560305441741594888084214535928734729468521668528203051863407473864757,2026-05-02T14:00:00Z,2026-05-02T14:00:00Z,0.51,0.52,0.515,0.010000000000000009,154414.47999999998,742996.6449,50382.462786,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Brentford FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2018984,394220,epl-bre-wes-2026-05-02-bre,Will Brentford FC win on 2026-05-02?,match_winner,No,35686405030866929849700346323869620334574508723461199782160486913247490041013,2026-05-02T14:00:00Z,2026-05-02T14:00:00Z,0.48,0.49,0.485,0.010000000000000009,154414.47999999998,742996.6449,50382.462786,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Brentford FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2011784,390975,epl-lee-bur-2026-05-01-spread-home-1pt5,Spread: Leeds United FC (-1.5),player_market,Leeds United FC,61066279927546645657614755806279338200234997955683496604317247804191493262936,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.47,0.48,0.475,0.010000000000000009,129888.75,227965.7298,32895.418081,https://www.premierleague.com/,"In the upcoming Premier League game, scheduled for May 1 at 3:00 PM ET:
+
+This market will resolve to ""Leeds United FC"" if Leeds United FC win the game by 2 or more goals.
+
+Otherwise, this market will resolve to ""Burnley FC"".
+
+If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50–50.
+
+This market will resolve according to the official final score published on premierleague.com. This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2011784,390975,epl-lee-bur-2026-05-01-spread-home-1pt5,Spread: Leeds United FC (-1.5),player_market,Burnley FC,33157265811919511856667109732842466964928115087461744095221593535299845246611,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.52,0.53,0.525,0.010000000000000009,129888.75,227965.7298,32895.418081,https://www.premierleague.com/,"In the upcoming Premier League game, scheduled for May 1 at 3:00 PM ET:
+
+This market will resolve to ""Leeds United FC"" if Leeds United FC win the game by 2 or more goals.
+
+Otherwise, this market will resolve to ""Burnley FC"".
+
+If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50–50.
+
+This market will resolve according to the official final score published on premierleague.com. This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2019015,394227,epl-wol-sun-2026-05-02-sun,Will Sunderland AFC win on 2026-05-02?,match_winner,Yes,83460381129027135204339181348338662846394641254476400430675661591711875427505,2026-05-02T14:00:00Z,2026-05-02T14:00:00Z,0.45,0.46,0.455,0.010000000000000009,45767.82,724468.5518,62588.79638800002,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Sunderland AFC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2019015,394227,epl-wol-sun-2026-05-02-sun,Will Sunderland AFC win on 2026-05-02?,match_winner,No,108451950372224880104683215532692948346410567395406555046559860068035945210923,2026-05-02T14:00:00Z,2026-05-02T14:00:00Z,0.54,0.55,0.545,0.010000000000000009,45767.82,724468.5518,62588.79638800002,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Sunderland AFC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2011794,390975,epl-lee-bur-2026-05-01-total-2pt5,Leeds United FC vs. Burnley FC: O/U 2.5,over_under,Over,112483683434484836678748482832719807465289541587350594653864185988895941419634,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.57,0.58,0.575,0.010000000000000009,27606.010000000002,184248.2538,12259.265564,https://www.premierleague.com/,"In the upcoming Premier League game between Leeds United FC and Burnley FC, scheduled for May 1 at 3:00 PM ET:
+
+This market will resolve to ""Over"" if Leeds United FC and Burnley FC combine to score 3 or more goals in this game.
+
+If the combined total is less than 3, this market will resolve to ""Under"".
+
+If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50–50.
+
+If the game is started but not completed, this market will resolve according to the official final score published on premierleague.com. This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2011794,390975,epl-lee-bur-2026-05-01-total-2pt5,Leeds United FC vs. Burnley FC: O/U 2.5,over_under,Under,66094654874729683878154463403895469777960617658443427819927180587957611600776,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.42,0.43,0.425,0.010000000000000009,27606.010000000002,184248.2538,12259.265564,https://www.premierleague.com/,"In the upcoming Premier League game between Leeds United FC and Burnley FC, scheduled for May 1 at 3:00 PM ET:
+
+This market will resolve to ""Over"" if Leeds United FC and Burnley FC combine to score 3 or more goals in this game.
+
+If the combined total is less than 3, this market will resolve to ""Under"".
+
+If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50–50.
+
+If the game is started but not completed, this market will resolve according to the official final score published on premierleague.com. This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2018958,394212,epl-new-bri-2026-05-02-new,Will Newcastle United FC win on 2026-05-02?,match_winner,Yes,10430355672098898151451581512237023863677418842169265031382500009796953139518,2026-05-02T14:00:00Z,2026-05-02T14:00:00Z,0.38,0.39,0.385,0.010000000000000009,81320.01,774938.207,22529.009720000005,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Newcastle United FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2018958,394212,epl-new-bri-2026-05-02-new,Will Newcastle United FC win on 2026-05-02?,match_winner,No,83184116633415280570085060305096183609744537112984688763344095873618382246266,2026-05-02T14:00:00Z,2026-05-02T14:00:00Z,0.61,0.62,0.615,0.010000000000000009,81320.01,774938.207,22529.009720000005,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Newcastle United FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2019027,394234,epl-ars-ful-2026-05-02-ars,Will Arsenal FC win on 2026-05-02?,match_winner,Yes,78701775620178553180471269810733093797908221696367375902847334236432735815765,2026-05-02T16:30:00Z,2026-05-02T16:30:00Z,0.67,0.68,0.675,0.010000000000000009,13082.88,760111.4851,19253.607415000002,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Arsenal FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2019027,394234,epl-ars-ful-2026-05-02-ars,Will Arsenal FC win on 2026-05-02?,match_winner,No,9051958124370658812563778849107436647274967727656769497064627894622339079817,2026-05-02T16:30:00Z,2026-05-02T16:30:00Z,0.32,0.33,0.325,0.010000000000000009,13082.88,760111.4851,19253.607415000002,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Arsenal FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2010948,390786,epl-lee-bur-2026-05-01-lee,Will Leeds United FC win on 2026-05-01?,match_winner,No,19541457590143384962139552966556269451489628455821374008178055092972563966370,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.28,0.29,0.28500000000000003,0.009999999999999953,421652.61,1075479.0674,959551.3655269992,https://www.premierleague.com/,"In the upcoming game, scheduled for May 1, 2026
+If Leeds United FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2010948,390786,epl-lee-bur-2026-05-01-lee,Will Leeds United FC win on 2026-05-01?,match_winner,Yes,4919456738519376240426436617790787996537504998863354839462472795769607838341,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.71,0.72,0.715,0.010000000000000009,421652.61,1075479.0674,959551.3655269992,https://www.premierleague.com/,"In the upcoming game, scheduled for May 1, 2026
+If Leeds United FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2018962,394212,epl-new-bri-2026-05-02-draw,Will Newcastle United FC vs. Brighton & Hove Albion FC end in a draw?,draw,Yes,100705412996925167384068124888185359668642079366408163419335210326656417334060,2026-05-02T14:00:00Z,2026-05-02T14:00:00Z,0.25,0.26,0.255,0.010000000000000009,29741.29,805857.785,11302.721624,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If the game ends in a draw, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve to ""Yes"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2018962,394212,epl-new-bri-2026-05-02-draw,Will Newcastle United FC vs. Brighton & Hove Albion FC end in a draw?,draw,No,52550676756195954590456638306214867397111722192780464795469860244995757863688,2026-05-02T14:00:00Z,2026-05-02T14:00:00Z,0.74,0.75,0.745,0.010000000000000009,29741.29,805857.785,11302.721624,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If the game ends in a draw, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve to ""Yes"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2010957,390786,epl-lee-bur-2026-05-01-draw,Will Leeds United FC vs. Burnley FC end in a draw?,draw,No,16722525408772594988021675575212738179364351804066609146366996029234035206450,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.81,0.82,0.815,0.009999999999999898,78136.02,934540.067,39512.04825200002,https://www.premierleague.com/,"In the upcoming game, scheduled for May 1, 2026
+If the game ends in a draw, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve to ""Yes"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2010957,390786,epl-lee-bur-2026-05-01-draw,Will Leeds United FC vs. Burnley FC end in a draw?,draw,Yes,2155290132096787878561860090299716301885151809844479404450316023320224047615,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.18,0.19,0.185,0.010000000000000009,78136.02,934540.067,39512.04825200002,https://www.premierleague.com/,"In the upcoming game, scheduled for May 1, 2026
+If the game ends in a draw, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve to ""Yes"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2019010,394227,epl-wol-sun-2026-05-02-wol,Will Wolverhampton Wanderers FC win on 2026-05-02?,match_winner,Yes,83688174767668383095665818464355934900962472109899682168428684756015900540843,2026-05-02T14:00:00Z,2026-05-02T14:00:00Z,0.26,0.27,0.265,0.010000000000000009,25241.79,737698.4151,9145.177193,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Wolverhampton Wanderers FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2019010,394227,epl-wol-sun-2026-05-02-wol,Will Wolverhampton Wanderers FC win on 2026-05-02?,match_winner,No,101900593474017644196833582364702380602245137902385677948022385093284044201260,2026-05-02T14:00:00Z,2026-05-02T14:00:00Z,0.73,0.74,0.735,0.010000000000000009,25241.79,737698.4151,9145.177193,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Wolverhampton Wanderers FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2019031,394234,epl-ars-ful-2026-05-02-ful,Will Fulham FC win on 2026-05-02?,match_winner,Yes,18546105335652622381489300343302021037806614584275784428340145571204074449314,2026-05-02T16:30:00Z,2026-05-02T16:30:00Z,0.11,0.12,0.11499999999999999,0.009999999999999995,41745.28,731486.6679,9856.61583,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Fulham FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2019031,394234,epl-ars-ful-2026-05-02-ful,Will Fulham FC win on 2026-05-02?,match_winner,No,92213116008739741430304732570214053214428654562875392719198018220056194369741,2026-05-02T16:30:00Z,2026-05-02T16:30:00Z,0.88,0.89,0.885,0.010000000000000009,41745.28,731486.6679,9856.61583,https://www.premierleague.com/,"In the upcoming game, scheduled for May 2, 2026
+If Fulham FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2010963,390786,epl-lee-bur-2026-05-01-bur,Will Burnley FC win on 2026-05-01?,match_winner,Yes,70527277902365073030818779230920528917628236638610664539729513629692163698834,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.1,0.11,0.10500000000000001,0.009999999999999995,131402.58,929129.068,165016.10362899993,https://www.premierleague.com/,"In the upcoming game, scheduled for May 1, 2026
+If Burnley FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2010963,390786,epl-lee-bur-2026-05-01-bur,Will Burnley FC win on 2026-05-01?,match_winner,No,14981407487365249172274760718803575918026367142553063138672053458442029642679,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.89,0.9,0.895,0.010000000000000009,131402.58,929129.068,165016.10362899993,https://www.premierleague.com/,"In the upcoming game, scheduled for May 1, 2026
+If Burnley FC wins, this market will resolve to ""Yes"".
+Otherwise, this market will resolve to ""No"".
+If the game is postponed, this market will remain open until the game has been completed.
+If the game is canceled entirely, with no make-up game, this market will resolve ""No"".
+This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2011792,390975,epl-lee-bur-2026-05-01-total-1pt5,Leeds United FC vs. Burnley FC: O/U 1.5,over_under,Over,72986900201613914181775491472445738174405735250261587243431407615662441578726,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.8,0.81,0.805,0.010000000000000009,7171.7300000000005,57287.2226,5813.215771999996,https://www.premierleague.com/,"In the upcoming Premier League game between Leeds United FC and Burnley FC, scheduled for May 1 at 3:00 PM ET:
+
+This market will resolve to ""Over"" if Leeds United FC and Burnley FC combine to score 2 or more goals in this game.
+
+If the combined total is less than 2, this market will resolve to ""Under"".
+
+If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50–50.
+
+If the game is started but not completed, this market will resolve according to the official final score published on premierleague.com. This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2011792,390975,epl-lee-bur-2026-05-01-total-1pt5,Leeds United FC vs. Burnley FC: O/U 1.5,over_under,Under,84960690761637925318249500673002742681473597505722134944882232889142201422410,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.19,0.2,0.195,0.010000000000000009,7171.7300000000005,57287.2226,5813.215771999996,https://www.premierleague.com/,"In the upcoming Premier League game between Leeds United FC and Burnley FC, scheduled for May 1 at 3:00 PM ET:
+
+This market will resolve to ""Over"" if Leeds United FC and Burnley FC combine to score 2 or more goals in this game.
+
+If the combined total is less than 2, this market will resolve to ""Under"".
+
+If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50–50.
+
+If the game is started but not completed, this market will resolve according to the official final score published on premierleague.com. This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2015918,392917,epl-lee-bur-2026-05-01-exact-score-1-2,Exact Score: Leeds United FC 1 - 2 Burnley FC?,correct_score,Yes,32231454395492651454773436809596573746771204458967322730677248219966348465007,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.03,0.04,0.035,0.010000000000000002,1596.9,5619.38554,5798.063623,,"In the upcoming Premier League game between Leeds United FC and Burnley FC, scheduled for May 1, 2026 at 3:00 PM ET: This market will resolve based on the final score of the Leeds United FC vs. Burnley FC match originally scheduled for May 1, 2026 at 3:00 PM ET, considering only the result at the end of 90 minutes of regulation plus stoppage time; extra time and penalty shoot-outs are excluded. If the actual score is not one of the explicitly listed outcomes, the market resolves to ""Any Other Score."" If the match is postponed, the market will remain open until it is completed; if it is canceled with no make-up game, the market resolves to ""0-0."" The primary resolution source for this market will be the official statistics of the event as recognized by the governing body or event organizers. However, if final official statistics are not published within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2015918,392917,epl-lee-bur-2026-05-01-exact-score-1-2,Exact Score: Leeds United FC 1 - 2 Burnley FC?,correct_score,No,54182234372485460022890618719074067524525729242726453624115002416155611533976,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.96,0.97,0.965,0.010000000000000009,1596.9,5619.38554,5798.063623,,"In the upcoming Premier League game between Leeds United FC and Burnley FC, scheduled for May 1, 2026 at 3:00 PM ET: This market will resolve based on the final score of the Leeds United FC vs. Burnley FC match originally scheduled for May 1, 2026 at 3:00 PM ET, considering only the result at the end of 90 minutes of regulation plus stoppage time; extra time and penalty shoot-outs are excluded. If the actual score is not one of the explicitly listed outcomes, the market resolves to ""Any Other Score."" If the match is postponed, the market will remain open until it is completed; if it is canceled with no make-up game, the market resolves to ""0-0."" The primary resolution source for this market will be the official statistics of the event as recognized by the governing body or event organizers. However, if final official statistics are not published within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2011790,390975,epl-lee-bur-2026-05-01-spread-away-2pt5,Spread: Burnley FC (-2.5),player_market,Burnley FC,16856176043760436251734634146557358411260122940870433603281976874716814254712,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.006,0.027,0.0165,0.020999999999999998,47.81,16156.40007,5858.794999999999,https://www.premierleague.com/,"In the upcoming Premier League game, scheduled for May 1 at 3:00 PM ET:
+
+This market will resolve to ""Burnley FC"" if Burnley FC win the game by 3 or more goals.
+
+Otherwise, this market will resolve to ""Leeds United FC"".
+
+If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50–50.
+
+This market will resolve according to the official final score published on premierleague.com. This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,
+2011790,390975,epl-lee-bur-2026-05-01-spread-away-2pt5,Spread: Burnley FC (-2.5),player_market,Leeds United FC,58673156343808162219201536570507902651096636182569926595877742801436297467670,2026-05-01T19:00:00Z,2026-05-01T19:00:00Z,0.973,0.994,0.9835,0.02100000000000002,47.81,16156.40007,5858.794999999999,https://www.premierleague.com/,"In the upcoming Premier League game, scheduled for May 1 at 3:00 PM ET:
+
+This market will resolve to ""Burnley FC"" if Burnley FC win the game by 3 or more goals.
+
+Otherwise, this market will resolve to ""Leeds United FC"".
+
+If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50–50.
+
+This market will resolve according to the official final score published on premierleague.com. This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.
+
+The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.",,,,,,,football,premier league,,,,,,,,,TRUE,Fill external odds manually; verify PM outcome/token correspondence before use.,

@@ -1,0 +1,43 @@
+app:
+  name: pm-sports-research
+  data_dir: ./data
+  paper_mode: true
+  log_level: INFO
+polymarket:
+  gamma_base_url: https://gamma-api.polymarket.com
+  clob_base_url: https://clob.polymarket.com
+  clob_ws_url: wss://ws-subscriptions-clob.polymarket.com/ws/market
+strategy:
+  min_edge_net: 0.01
+  max_spread: 0.10
+  min_liquidity: 0.0
+execution:
+  initial_cash: 1000.0
+  fee_rate_default: 0.0
+  slippage_buffer: 0.0
+  delay_seconds: 0.0
+  strict_backtest: true
+  allow_partial_fills: true
+risk:
+  max_notional_per_trade: 250.0
+  max_position_per_market: 1000.0
+  max_total_exposure: 1000.0
+  allow_shorting: false
+safety:
+  paper_mode: true
+  live_trading_enabled: false
+  private_keys_supported: false
+
+data_collection:
+  market_limit: 500
+  universe_profile: sports_all
+  sports_only: true
+  football_only: false
+  min_liquidity: 0.0
+  min_volume_24h: 0.0
+  require_enable_order_book: true
+  request_timeout_seconds: 20
+  max_retries: 3
+  retry_backoff_seconds: 1.0
+  clob_snapshot_limit: 200
+  polling_interval_seconds: 5
