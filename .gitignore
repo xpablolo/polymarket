@@ -1,9 +1,39 @@
+# Python runtime/cache
 __pycache__/
 *.py[cod]
+*$py.class
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Local virtual environments
 .venv/
-.env
+venv/
+env/
+
+# OS/editor noise
 .DS_Store
+.idea/
+.vscode/
+
+# Secrets and local machine config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+.streamlit/secrets.toml
+
+# Logs / local databases
+*.log
+*.sqlite
+*.sqlite3
+*.duckdb
+*.duckdb.wal
 
 # Local research data; keep directory skeletons only.
 data/raw/*
@@ -12,9 +42,11 @@ data/processed/*
 data/paper_trades/*
 data/reports/*
 data/parquet/*
+data/cache/*
 !data/raw/.gitkeep
 !data/interim/.gitkeep
 !data/processed/.gitkeep
 !data/paper_trades/.gitkeep
 !data/reports/.gitkeep
 !data/parquet/.gitkeep
+!data/cache/.gitkeep

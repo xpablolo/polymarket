@@ -11,6 +11,7 @@ from typing import Any
 from pm_sports.config import EffectiveConfig
 from pm_sports.data.artifact_metadata import write_artifact_metadata
 from pm_sports.data.schemas import EXTERNAL_ODDS_COLUMN_ALIASES, REQUIRED_EXTERNAL_ODDS_COLUMNS
+from pm_sports.data.football_market_parsing import external_subtype_for_provider_market
 from pm_sports.math.odds_math import devig_external_odds_rows, normalize_external_market_type
 from pm_sports.storage import Storage
 
@@ -97,6 +98,15 @@ def _normalize_external_odds_row(row: dict[str, Any]) -> dict[str, Any]:
     normalized["outcome"] = str(normalized.get("outcome", "")).strip()
     normalized["event_id_external"] = str(normalized.get("event_id_external") or "").strip()
     normalized["source"] = str(normalized.get("source") or "csv").strip()
+    normalized["provider"] = str(normalized.get("provider") or normalized.get("source") or "").strip()
+    normalized["provider_event_id"] = str(normalized.get("provider_event_id") or normalized.get("event_id_external") or "").strip()
+    normalized["bookmaker_key"] = str(normalized.get("bookmaker_key") or normalized.get("bookmaker") or "").strip()
+    normalized["provider_market_key"] = str(normalized.get("provider_market_key") or normalized.get("market_type") or "").strip()
+    subtype = external_subtype_for_provider_market(str(normalized.get("provider_market_key") or ""), str(normalized.get("market_type") or ""))
+    normalized["external_market_subtype"] = str(normalized.get("external_market_subtype") or subtype.market_subtype).strip()
+    normalized["external_period"] = str(normalized.get("external_period") or normalized.get("period") or subtype.period).strip()
+    if normalized.get("external_supported_for_pm_matching") in (None, ""):
+        normalized["external_supported_for_pm_matching"] = subtype.is_supported_for_external_fair_value
     normalized["is_live"] = _parse_bool(normalized.get("is_live"))
     normalized["period"] = str(normalized.get("period") or "").strip()
     normalized["line"] = str(normalized.get("line") or "").strip()

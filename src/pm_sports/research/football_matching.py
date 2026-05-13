@@ -12,12 +12,14 @@ import math
 import re
 import unicodedata
 from collections import Counter, defaultdict
+from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
 from pm_sports.config import EffectiveConfig
 from pm_sports.data.artifact_metadata import write_artifact_metadata
+from pm_sports.data.football_market_parsing import external_subtype_for_provider_market, infer_market_subtype, parse_football_market_terms, subtype_compatibility
 from pm_sports.data.loaders import write_rows_csv
 from pm_sports.data.market_universe import profile_reports_dir
 from pm_sports.math.odds_math import external_odds_group_key, normalize_external_market_type
@@ -27,6 +29,7 @@ DEFAULT_MATCH_THRESHOLD = 0.60
 HIGH_CONFIDENCE_THRESHOLD = 0.85
 MEDIUM_CONFIDENCE_THRESHOLD = 0.70
 DEFAULT_MAX_TIME_DIFF_MINUTES = 180
+DEFAULT_MAX_TIME_DIFF_MINUTES_ENDDATE_FALLBACK = 1440
 MATCH_DECISIONS = {
     "MATCH_HIGH_CONFIDENCE",
     "MATCH_MEDIUM_CONFIDENCE",
@@ -72,6 +75,14 @@ FOOTBALL_POSITIVE_MATCHES_REVIEW_COLUMNS = [
     "final_match_score",
     "time_diff_minutes",
 ]
+
+
+@dataclass(frozen=True)
+class ResolvedTime:
+    time_value: str
+    time_source: str
+    parse_status: str
+    warning: str = ""
 
 
 def normalize_team_name(value: str, aliases: dict[str, str] | None = None) -> str:
@@ -150,9 +161,13 @@ def group_external_odds_rows(rows: list[dict[str, Any]]) -> list[dict[str, Any]]
                 "league": first.get("league", ""),
                 "market_type": normalize_external_market_type(str(first.get("market_type", ""))),
                 "bookmaker": first.get("bookmaker", ""),
+                "provider_market_key": first.get("provider_market_key", ""),
                 "line": first.get("line", ""),
                 "handicap": first.get("handicap", ""),
-                "period": first.get("period", ""),
+                "period": first.get("external_period") or first.get("period", ""),
+                "external_market_subtype": first.get("external_market_subtype") or external_subtype_for_provider_market(str(first.get("provider_market_key") or ""), str(first.get("market_type") or "")).market_subtype,
+                "external_period": first.get("external_period") or first.get("period", ""),
+                "external_supported_for_pm_matching": first.get("external_supported_for_pm_matching", True),
                 "valid_market_group": all(bool(row.get("valid_market_group")) for row in group_rows),
                 "warning": "; ".join(sorted({str(row.get("warning", "")) for row in group_rows if row.get("warning")})),
             }
@@ -170,7 +185,7 @@ def match_polymarket_to_external(
 ) -> dict[str, list[dict[str, Any]]]:
     """Conservatively match PM football markets to external odds groups."""
     aliases = aliases or load_team_aliases()
-    football_markets = [market for market in markets if market.get("sport") == "football"]
+    football_markets = [enrich_market_time_fields(market) for market in markets if market.get("sport") == "football"]
     external_groups = group_external_odds_rows(external_rows)
 
     matched: list[dict[str, Any]] = []
@@ -219,6 +234,79 @@ def match_polymarket_to_external(
     }
 
 
+def filter_pm_markets_for_provider_matching(
+    markets: list[dict[str, Any]],
+    orderbooks: list[dict[str, Any]] | None,
+    config: EffectiveConfig | None = None,
+    *,
+    diagnostics_only: bool = False,
+) -> dict[str, Any]:
+    """Return a clean PM universe for provider matching plus audit counts."""
+    orderbooks = orderbooks or []
+    book_by_market: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for book in orderbooks:
+        book_by_market[str(book.get("market_id") or "")].append(book)
+    supported_types = {"match_winner", "draw", "over_under"}
+    annotated: list[dict[str, Any]] = []
+    supported: list[dict[str, Any]] = []
+    reason_counts: Counter[str] = Counter()
+    subtype_counts: Counter[str] = Counter()
+    unsupported_subtype_counts: Counter[str] = Counter()
+    require_books = bool(getattr(config, "matching_require_orderbook_for_provider_matching", True)) and not diagnostics_only
+    for market in markets:
+        row = enrich_market_time_fields(market)
+        market_id = str(row.get("market_id") or "")
+        market_type = normalize_external_market_type(str(row.get("market_type") or ""))
+        subtype = infer_market_subtype(str(row.get("question") or ""), market_type, row)
+        row.update(subtype.to_row(prefix="pm"))
+        token_ids = _coerce_list(row.get("clobTokenIds"))
+        books = book_by_market.get(market_id, [])
+        if str(row.get("sport") or "") != "football":
+            reason = "UNKNOWN_SPORT"
+        elif bool(row.get("closed")):
+            reason = "CLOSED_MARKET"
+        elif not bool(row.get("enable_order_book")):
+            reason = "NO_ORDERBOOK"
+        elif not token_ids:
+            reason = "INVALID_TOKEN_IDS"
+        elif market_type not in supported_types:
+            reason = "UNSUPPORTED_MARKET_TYPE"
+        elif not subtype.is_supported_for_external_fair_value:
+            reason = subtype.unsupported_reason or "UNSUPPORTED_MARKET_SUBTYPE"
+        elif row.get("pm_time_parse_status") == "MISSING":
+            reason = "MISSING_EVENT_TIME"
+        elif require_books and not books:
+            reason = "NO_ORDERBOOK"
+        elif require_books and not any(_book_has_bid_ask(book) for book in books):
+            reason = "NO_BID_ASK"
+        else:
+            reason = "SUPPORTED"
+        row["pm_universe_filter_status"] = "SUPPORTED" if reason == "SUPPORTED" else "FILTERED"
+        row["pm_universe_filter_reason"] = reason
+        annotated.append(row)
+        reason_counts[reason] += 1
+        subtype_counts[subtype.market_subtype] += 1
+        if not subtype.is_supported_for_external_fair_value:
+            unsupported_subtype_counts[subtype.market_subtype] += 1
+            reason_counts["UNSUPPORTED_MARKET_SUBTYPE"] += 1
+        if reason == "SUPPORTED":
+            supported.append(row)
+    return {
+        "supported_markets": supported,
+        "annotated_markets": annotated,
+        "summary": {
+            "raw_pm_markets": len(markets),
+            "filtered_pm_markets": len(supported),
+            "filter_reason_counts": dict(reason_counts),
+            "filtered_out_by_market_type": {key: value for key, value in reason_counts.items() if key == "UNSUPPORTED_MARKET_TYPE"},
+            "filtered_out_by_market_subtype": dict(unsupported_subtype_counts),
+            "supported_subtype_counts": dict(Counter(str(row.get("pm_market_subtype") or "") for row in supported)),
+            "unsupported_subtype_counts": dict(unsupported_subtype_counts),
+            "market_subtype_counts": dict(subtype_counts),
+        },
+    }
+
+
 def score_market_to_external_group(
     market: dict[str, Any],
     group: dict[str, Any],
@@ -229,15 +317,23 @@ def score_market_to_external_group(
     aliases = aliases or {}
     sport_score = sport_match_score(market.get("sport"), group.get("sport"))
     team_score = team_match_score(market, group, aliases=aliases)
+    resolved_time = resolve_pm_event_time(market)
+    max_allowed = _max_time_diff_for_resolved_time(resolved_time, team_score=team_score, default=max_time_diff_minutes)
     time_score, time_diff_minutes, time_rejected = time_match_detail(
-        market.get("start_time"),
+        resolved_time.time_value,
         group.get("start_time"),
         market_type=str(group.get("market_type", "")) or str(market.get("market_type", "")),
         is_live=any(bool(row.get("is_live")) for row in group.get("rows", [])),
-        max_time_diff_minutes=max_time_diff_minutes,
+        max_time_diff_minutes=max_allowed,
     )
     type_score = market_type_match_score(str(market.get("market_type", "unknown")), str(group.get("market_type", "unknown")))
-    line_score, line_mismatch = over_under_line_score(market, group)
+    pm_subtype = infer_market_subtype(str(market.get("question") or ""), str(market.get("market_type") or ""), market)
+    external_subtype = external_subtype_for_provider_market("", str(group.get("market_type") or ""))
+    external_subtype = external_subtype_for_provider_market(str(group.get("provider_market_key") or ""), str(group.get("market_type") or "")) if group.get("provider_market_key") else external_subtype
+    if group.get("external_market_subtype"):
+        external_subtype = external_subtype_for_provider_market("h2h" if group.get("external_market_subtype") == "full_time_1x2" else "totals" if group.get("external_market_subtype") == "full_time_over_under" else "", str(group.get("market_type") or ""))
+    subtype_match, subtype_score, subtype_rejection_reason = subtype_compatibility(pm_subtype, external_subtype)
+    line_score, line_mismatch, line_rejection_reason = over_under_line_detail(market, group)
     rules_score, rules_mismatch = rules_match_score(market, group)
     outcome_score = outcome_mapping_score(market, group, aliases=aliases)
     league_bonus = 0.0
@@ -251,16 +347,20 @@ def score_market_to_external_group(
         # loose. Keep it below the usable threshold unless at least one team name
         # or normalized event identity overlaps.
         final = min(final, 0.49)
+    decision_time_score = min(time_score, 0.84) if resolved_time.warning == "TIME_SOURCE_ENDDATE_FALLBACK" else time_score
     decision = match_decision(
         market=market,
         group=group,
         sport_score=sport_score,
         team_score=team_score,
-        time_score=time_score,
+        time_score=decision_time_score,
         time_rejected=time_rejected,
         type_score=type_score,
         outcome_score=outcome_score,
+        subtype_match=subtype_match,
+        subtype_rejection_reason=subtype_rejection_reason,
         line_mismatch=line_mismatch,
+        line_rejection_reason=line_rejection_reason,
         rules_mismatch=rules_mismatch,
         final=final,
     )
@@ -278,10 +378,24 @@ def score_market_to_external_group(
         "team_match_score": round(team_score, 4),
         "time_match_score": round(time_score, 4),
         "market_type_match_score": round(type_score, 4),
+        "pm_market_subtype": pm_subtype.market_subtype,
+        "external_market_subtype": external_subtype.market_subtype,
+        "subtype_match": subtype_match,
+        "subtype_match_score": round(subtype_score, 4),
+        "subtype_rejection_reason": subtype_rejection_reason,
+        "pm_subtype_supported": pm_subtype.is_supported_for_external_fair_value,
+        "external_subtype_supported": external_subtype.is_supported_for_external_fair_value,
         "outcome_match_score": round(outcome_score, 4),
         "rules_match_score": round(rules_score, 4),
         "line_match_score": round(line_score, 4),
         "time_diff_minutes": time_diff_minutes,
+        "pm_time_used": resolved_time.time_value,
+        "pm_time_source": resolved_time.time_source,
+        "pm_time_parse_status": resolved_time.parse_status,
+        "pm_time_warning": resolved_time.warning,
+        "provider_start_time": group.get("start_time", ""),
+        "time_alignment_status": "TIME_REJECTED" if time_rejected else "TIME_MATCH" if time_diff_minutes is not None else "TIME_UNKNOWN",
+        "line_rejection_reason": line_rejection_reason,
         "final_match_score": round(final, 4),
         "confidence": confidence,
         "decision": decision,
@@ -392,24 +506,30 @@ def market_type_match_score(pm_market_type: str, external_market_type: str) -> f
         return 0.90
     if pm == "over_under" and ext == "over_under":
         return 1.0
+    if pm in {"spread", "handicap"} and ext in {"spread", "handicap"}:
+        return 1.0
     if pm in {"to_advance", "tournament_winner", "next_goal"} and pm == ext:
         return 1.0
     return 0.0
 
 
 def over_under_line_score(market: dict[str, Any], group: dict[str, Any]) -> tuple[float, bool]:
+    score, mismatch, _ = over_under_line_detail(market, group)
+    return score, mismatch
+
+
+def over_under_line_detail(market: dict[str, Any], group: dict[str, Any]) -> tuple[float, bool, str]:
     pm_type = normalize_external_market_type(str(market.get("market_type", "")))
     ext_type = normalize_external_market_type(str(group.get("market_type", "")))
     if pm_type != "over_under" and ext_type != "over_under":
-        return 1.0, False
+        return 1.0, False, ""
     pm_line = _extract_line_from_market(market)
     ext_line = _float_or_none(group.get("line"))
-    if ext_line is None:
-        return 0.0, True
     if pm_line is None:
-        # Cannot prove mismatch from PM text; keep conservative but not fatal.
-        return 0.70, False
-    return (1.0, False) if abs(pm_line - ext_line) <= 0.01 else (0.0, True)
+        return 0.0, True, "REJECT_OVER_UNDER_LINE_MISSING"
+    if ext_line is None:
+        return 0.0, True, "REJECT_OVER_UNDER_LINE_MISSING"
+    return (1.0, False, "") if abs(pm_line - ext_line) <= 0.01 else (0.0, True, "REJECT_OVER_UNDER_LINE_MISMATCH")
 
 
 def rules_match_score(market: dict[str, Any], group: dict[str, Any]) -> tuple[float, bool]:
@@ -442,7 +562,7 @@ def outcome_mapping_score(market: dict[str, Any], group: dict[str, Any], *, alia
     if pm_yes_no:
         mentioned = [outcome for outcome in ext_norm if outcome and _contains_normalized(question, outcome)]
         if len(mentioned) == 1:
-            return 0.85
+            return 1.0
         if len(mentioned) > 1 and normalize_external_market_type(str(group.get("market_type", ""))) in {"1x2", "two_way", "match_winner"}:
             return 0.70
         if normalize_external_market_type(str(group.get("market_type", ""))) == "over_under":
@@ -453,6 +573,8 @@ def outcome_mapping_score(market: dict[str, Any], group: dict[str, Any], *, alia
     if normalize_external_market_type(str(group.get("market_type", ""))) == "tournament_winner":
         mentioned = [outcome for outcome in ext_norm if outcome and _contains_normalized(question, outcome)]
         return 0.85 if len(mentioned) == 1 else 0.55
+    if normalize_external_market_type(str(group.get("market_type", ""))) in {"spread", "handicap"}:
+        return 0.70 if pm_yes_no else 0.0
     return 0.0
 
 
@@ -466,16 +588,21 @@ def match_decision(
     time_rejected: bool,
     type_score: float,
     outcome_score: float,
-    line_mismatch: bool,
-    rules_mismatch: bool,
-    final: float,
+    subtype_match: bool = True,
+    subtype_rejection_reason: str = "",
+    line_mismatch: bool = False,
+    line_rejection_reason: str = "",
+    rules_mismatch: bool = False,
+    final: float = 0.0,
 ) -> str:
     if sport_score < 1.0:
         return "REJECT_SPORT_MISMATCH"
     if type_score <= 0.0:
         return "REJECT_MARKET_TYPE_MISMATCH"
+    if not subtype_match:
+        return subtype_rejection_reason or "MARKET_SUBTYPE_MISMATCH"
     if line_mismatch:
-        return "REJECT_OVER_UNDER_LINE_MISMATCH"
+        return line_rejection_reason or "REJECT_OVER_UNDER_LINE_MISMATCH"
     if rules_mismatch:
         return "REJECT_RULES_MISMATCH"
     if time_rejected:
@@ -523,6 +650,48 @@ def parse_datetime(value: Any) -> datetime | None:
         return datetime.fromisoformat(text.replace("Z", "+00:00"))
     except ValueError:
         return None
+
+
+def resolve_pm_event_time(market: dict[str, Any]) -> ResolvedTime:
+    raw = market.get("raw_json") if isinstance(market.get("raw_json"), dict) else {}
+    event = raw.get("event") if isinstance(raw.get("event"), dict) else {}
+    raw_market = raw.get("market") if isinstance(raw.get("market"), dict) else {}
+    candidates = [
+        ("game_start_time", raw_market.get("gameStartTime")),
+        ("event_start_time", event.get("startTime")),
+        ("market_start_time", market.get("start_time")),
+        ("event_start_date", event.get("eventDate")),
+        ("market_end_time", raw_market.get("endDate") or market.get("end_time")),
+        ("event_end_date", event.get("endDate")),
+    ]
+    for source, value in candidates:
+        if value in (None, ""):
+            continue
+        parsed = parse_datetime(value)
+        if parsed is None:
+            if source == "event_start_date":
+                parsed = parse_datetime(f"{value}T00:00:00Z")
+            if parsed is None:
+                continue
+        warning = "TIME_SOURCE_ENDDATE_FALLBACK" if source in {"market_end_time", "event_end_date"} else ""
+        return ResolvedTime(time_value=parsed.isoformat().replace("+00:00", "Z"), time_source=source, parse_status="PARSED", warning=warning)
+    return ResolvedTime(time_value="", time_source="unknown", parse_status="MISSING", warning="TIME_MISSING")
+
+
+def enrich_market_time_fields(market: dict[str, Any]) -> dict[str, Any]:
+    row = dict(market)
+    resolved = resolve_pm_event_time(row)
+    row["pm_time_used"] = resolved.time_value
+    row["pm_time_source"] = resolved.time_source
+    row["pm_time_parse_status"] = resolved.parse_status
+    row["pm_time_warning"] = resolved.warning
+    return row
+
+
+def _max_time_diff_for_resolved_time(resolved: ResolvedTime, *, team_score: float, default: int) -> int:
+    if resolved.warning == "TIME_SOURCE_ENDDATE_FALLBACK" and team_score >= 0.55:
+        return DEFAULT_MAX_TIME_DIFF_MINUTES_ENDDATE_FALLBACK
+    return int(default)
 
 
 def save_matching_report(
@@ -647,14 +816,25 @@ def matching_report_rows(match_result: dict[str, list[dict[str, Any]]]) -> list[
                 "market_id": market.get("market_id", ""),
                 "question": market.get("question", ""),
                 "pm_market_type": market.get("market_type", ""),
+                "pm_market_subtype": item.get("pm_market_subtype", market.get("pm_market_subtype", "")),
                 "external_event_name": group.get("event_name", ""),
                 "external_bookmaker": group.get("bookmaker", ""),
                 "external_market_type": group.get("market_type", ""),
+                "external_market_subtype": item.get("external_market_subtype", group.get("external_market_subtype", "")),
+                "subtype_match": item.get("subtype_match", ""),
+                "subtype_match_score": item.get("subtype_match_score", ""),
+                "subtype_rejection_reason": item.get("subtype_rejection_reason", ""),
                 "team_match_score": item.get("team_match_score"),
                 "time_match_score": item.get("time_match_score"),
                 "market_type_match_score": item.get("market_type_match_score"),
                 "outcome_match_score": item.get("outcome_match_score"),
                 "final_match_score": item.get("final_match_score"),
+                "pm_time_used": item.get("pm_time_used", ""),
+                "pm_time_source": item.get("pm_time_source", ""),
+                "provider_start_time": item.get("provider_start_time", ""),
+                "time_diff_minutes": item.get("time_diff_minutes", ""),
+                "time_alignment_status": item.get("time_alignment_status", ""),
+                "line_rejection_reason": item.get("line_rejection_reason", ""),
                 "confidence": item.get("confidence"),
                 "decision": item.get("decision", ""),
                 "reason": "",
@@ -680,10 +860,21 @@ def matching_report_rows(match_result: dict[str, list[dict[str, Any]]]) -> list[
                 "market_id": market.get("market_id", ""),
                 "question": market.get("question", ""),
                 "pm_market_type": market.get("market_type", ""),
+                "pm_market_subtype": item.get("pm_market_subtype", market.get("pm_market_subtype", "")),
                 "external_event_name": group.get("event_name", ""),
                 "external_bookmaker": group.get("bookmaker", ""),
                 "external_market_type": group.get("market_type", ""),
+                "external_market_subtype": item.get("external_market_subtype", group.get("external_market_subtype", "")),
+                "subtype_match": item.get("subtype_match", ""),
+                "subtype_match_score": item.get("subtype_match_score", ""),
+                "subtype_rejection_reason": item.get("subtype_rejection_reason", ""),
                 "final_match_score": item.get("final_match_score"),
+                "pm_time_used": item.get("pm_time_used", ""),
+                "pm_time_source": item.get("pm_time_source", ""),
+                "provider_start_time": item.get("provider_start_time", ""),
+                "time_diff_minutes": item.get("time_diff_minutes", ""),
+                "time_alignment_status": item.get("time_alignment_status", ""),
+                "line_rejection_reason": item.get("line_rejection_reason", ""),
                 "confidence": item.get("confidence"),
                 "decision": item.get("decision", ""),
                 "reason": item.get("decision", ""),
@@ -774,31 +965,42 @@ def _float_or_none(value: Any) -> float | None:
         return None
 
 
+def _truthy(value: Any) -> bool:
+    if isinstance(value, bool):
+        return value
+    return str(value or "").strip().lower() in {"true", "1", "yes", "y"}
+
+
+def _book_has_bid_ask(book: dict[str, Any]) -> bool:
+    has_bid = _truthy(book.get("has_bid")) or _float_or_none(book.get("best_bid")) is not None
+    has_ask = _truthy(book.get("has_ask")) or _float_or_none(book.get("best_ask")) is not None
+    return has_bid and has_ask
+
+
 def _extract_line_from_market(market: dict[str, Any]) -> float | None:
-    text = normalize_text(" ".join(str(market.get(key, "")) for key in ("question", "slug", "description", "rules")))
-    match = re.search(r"(?<![a-z0-9])(?:over|under|o/u|total goals?|goals?)\s*([0-9]+(?:\.[0-9]+)?)", text)
-    if not match:
-        match = re.search(r"([0-9]+(?:\.[0-9]+)?)\s*(?:goals?|total)", text)
-    if not match:
-        return None
-    try:
-        return float(match.group(1))
-    except (TypeError, ValueError):
-        return None
+    explicit = _float_or_none(market.get("pm_line"))
+    if explicit is not None:
+        return explicit
+    return parse_football_market_terms(market).get("pm_line")
 
 
 __all__ = [
     "DEFAULT_MAX_TIME_DIFF_MINUTES",
     "FOOTBALL_POSITIVE_MATCHES_REVIEW_COLUMNS",
     "MATCH_DECISIONS",
+    "ResolvedTime",
     "confidence_from_score",
+    "enrich_market_time_fields",
+    "filter_pm_markets_for_provider_matching",
     "group_external_odds_rows",
     "load_team_aliases",
     "match_polymarket_to_external",
     "market_type_match_score",
     "normalize_team_name",
     "normalize_text",
+    "parse_football_market_terms",
     "parse_datetime",
+    "resolve_pm_event_time",
     "save_matching_report",
     "save_positive_matches_review",
     "score_market_to_external_group",

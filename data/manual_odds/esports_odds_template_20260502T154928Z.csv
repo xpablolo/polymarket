@@ -1,0 +1,1657 @@
+pm_market_id,pm_event_id,pm_slug,pm_question,pm_game_title,pm_market_type,pm_market_subtype,pm_outcome,pm_map_number,pm_line,pm_handicap,pm_token_id,pm_start_time,pm_end_time,pm_best_bid,pm_best_ask,pm_mid,pm_spread,pm_depth_top,pm_liquidity,pm_volume_24h,pm_description,pm_rules,timestamp,provider,event_name,game_title,team_a,team_b,start_time,league,tournament,external_market_type,external_market_subtype,external_outcome,decimal_odds,line,handicap,map_number,source,notes
+1203393,146615,lol-al-wb-2026-01-20-game-handicap-away-1pt5,Game Handicap: AL (-1.5) vs Weibo Gaming (+1.5),league_of_legends,esports,map_handicap,Anyone's Legend,,,-1.5,69623041211810814027922702636616214959815537819534531346705476638031851518474,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend wins 2 or more games than Weibo Gaming in this match.
+
+Otherwise, this market will resolve to ""Weibo Gaming"".
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,map_handicap,,,,-1.5,,manual_csv,
+1203393,146615,lol-al-wb-2026-01-20-game-handicap-away-1pt5,Game Handicap: AL (-1.5) vs Weibo Gaming (+1.5),league_of_legends,esports,map_handicap,Weibo Gaming,,,-1.5,54064413017640625986064988699521637753655861780055807601319174496335764495466,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend wins 2 or more games than Weibo Gaming in this match.
+
+Otherwise, this market will resolve to ""Weibo Gaming"".
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,map_handicap,,,,-1.5,,manual_csv,
+1120394,146615,lol-al-wb-2026-01-20,LoL: Anyone's Legend vs Weibo Gaming (BO3),league_of_legends,esports,series_winner,Anyone's Legend,,,,7950610565367286047621492137175101271488554961393012687610843029382271036769,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market will resolve to ""Anyone's Legend"" if Anyone's Legend win against Weibo Gaming in the named LoL match in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming win against Anyone's Legend in the LoL match.
+
+If the game is postponed, this market will remain open until the game has been completed.
+
+If the game is canceled entirely, with no make-up game, this market will resolve 50-50.
+
+The resolution source for this market will be official information from https://liquipedia.net/leagueoflegends/Main_Page.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1120394,146615,lol-al-wb-2026-01-20,LoL: Anyone's Legend vs Weibo Gaming (BO3),league_of_legends,esports,series_winner,Weibo Gaming,,,,15635286439271381408658176354937685324281648606005694563305546496969209415019,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market will resolve to ""Anyone's Legend"" if Anyone's Legend win against Weibo Gaming in the named LoL match in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming win against Anyone's Legend in the LoL match.
+
+If the game is postponed, this market will remain open until the game has been completed.
+
+If the game is canceled entirely, with no make-up game, this market will resolve 50-50.
+
+The resolution source for this market will be official information from https://liquipedia.net/leagueoflegends/Main_Page.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1120395,146615,lol-al-wb-2026-01-20-game1,LoL: Anyone's Legend vs Weibo Gaming - Game 1 Winner,league_of_legends,esports,series_winner,Anyone's Legend,,,,41889201941091137986515040185389699573901973220779850414416516865647399388983,2026-01-20T09:00:00Z,2026-01-20T13:00:00Z,,,,,0.0,0.0,0.0,"This market will resolve to ""Anyone's Legend"" if Anyone's Legend win Game 1 against Weibo Gaming in this match in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming win Game 1 against Anyone's Legend in this match.
+
+If the match is concluded before Game 1 is played (e.g., a team clinches the match early), this market will resolve 50-50.
+
+If the match is postponed, this market will remain open until the match has been completed.
+
+If the match is canceled entirely with no make-up match, this market will resolve 50-50.
+
+The resolution source for this market will be official information from https://liquipedia.net/leagueoflegends/Main_Page.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1120395,146615,lol-al-wb-2026-01-20-game1,LoL: Anyone's Legend vs Weibo Gaming - Game 1 Winner,league_of_legends,esports,series_winner,Weibo Gaming,,,,112021684133520367687326333717844181811259511043373136688116824222341386955104,2026-01-20T09:00:00Z,2026-01-20T13:00:00Z,,,,,0.0,0.0,0.0,"This market will resolve to ""Anyone's Legend"" if Anyone's Legend win Game 1 against Weibo Gaming in this match in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming win Game 1 against Anyone's Legend in this match.
+
+If the match is concluded before Game 1 is played (e.g., a team clinches the match early), this market will resolve 50-50.
+
+If the match is postponed, this market will remain open until the match has been completed.
+
+If the match is canceled entirely with no make-up match, this market will resolve 50-50.
+
+The resolution source for this market will be official information from https://liquipedia.net/leagueoflegends/Main_Page.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1120396,146615,lol-al-wb-2026-01-20-game2,LoL: Anyone's Legend vs Weibo Gaming - Game 2 Winner,league_of_legends,esports,series_winner,Anyone's Legend,,,,64690022894608986174087354436309732787601114866802387936288398694189799213728,2026-01-20T09:00:00Z,2026-01-20T13:00:00Z,,,,,0.0,0.0,0.0,"This market will resolve to ""Anyone's Legend"" if Anyone's Legend win Game 2 against Weibo Gaming in this match in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming win Game 2 against Anyone's Legend in this match.
+
+If the match is concluded before Game 2 is played (e.g., a team clinches the match early), this market will resolve 50-50.
+
+If the match is postponed, this market will remain open until the match has been completed.
+
+If the match is canceled entirely with no make-up match, this market will resolve 50-50.
+
+The resolution source for this market will be official information from https://liquipedia.net/leagueoflegends/Main_Page.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1120396,146615,lol-al-wb-2026-01-20-game2,LoL: Anyone's Legend vs Weibo Gaming - Game 2 Winner,league_of_legends,esports,series_winner,Weibo Gaming,,,,26782208046069727641586837479609907744744583347944377729498438110010576765338,2026-01-20T09:00:00Z,2026-01-20T13:00:00Z,,,,,0.0,0.0,0.0,"This market will resolve to ""Anyone's Legend"" if Anyone's Legend win Game 2 against Weibo Gaming in this match in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming win Game 2 against Anyone's Legend in this match.
+
+If the match is concluded before Game 2 is played (e.g., a team clinches the match early), this market will resolve 50-50.
+
+If the match is postponed, this market will remain open until the match has been completed.
+
+If the match is canceled entirely with no make-up match, this market will resolve 50-50.
+
+The resolution source for this market will be official information from https://liquipedia.net/leagueoflegends/Main_Page.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1120397,146615,lol-al-wb-2026-01-20-total-games-2pt5,Games Total: O/U 2.5,league_of_legends,esports,total_maps,Over,,2.5,,115636984030105588988536529457699730146170485919664310129949697045657053297603,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"In the upcoming match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00am ET:
+
+This market will resolve to ""Over"" if Anyone's Legend and Weibo Gaming play 3 or more games in this series.
+
+If fewer than 3 games are played, this market will resolve to ""Under"".
+
+This market is based solely on the number of games played in the series, not which team wins.
+
+If the series is postponed, this market will remain open until the series has been completed.
+
+If the series is canceled entirely, with no make-up match, this market will resolve 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,total_maps,,,2.5,,,manual_csv,
+1120397,146615,lol-al-wb-2026-01-20-total-games-2pt5,Games Total: O/U 2.5,league_of_legends,esports,total_maps,Under,,2.5,,87894039572072949665441001982739935090353640186426149825784671454185094218255,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"In the upcoming match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00am ET:
+
+This market will resolve to ""Over"" if Anyone's Legend and Weibo Gaming play 3 or more games in this series.
+
+If fewer than 3 games are played, this market will resolve to ""Under"".
+
+This market is based solely on the number of games played in the series, not which team wins.
+
+If the series is postponed, this market will remain open until the series has been completed.
+
+If the series is canceled entirely, with no make-up match, this market will resolve 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,total_maps,,,2.5,,,manual_csv,
+1213279,146615,lol-al-wb-2026-01-20-inhibitor-handicap-away-1pt5,Series: Anyone's Legend Inhibitor Handicap (-1.5) vs Weibo Gaming (+1.5),league_of_legends,esports,map_handicap,Anyone's Legend,,-1.5,-1.5,24476966001421216003667381627345166669273832557787039383664809228438566233742,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures 2 or more inhibitors than Weibo Gaming in the match. 
+
+Otherwise, it will resolve to ""Weibo Gaming"".
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,map_handicap,,,-1.5,-1.5,,manual_csv,
+1213279,146615,lol-al-wb-2026-01-20-inhibitor-handicap-away-1pt5,Series: Anyone's Legend Inhibitor Handicap (-1.5) vs Weibo Gaming (+1.5),league_of_legends,esports,map_handicap,Weibo Gaming,,-1.5,-1.5,110699726600744689067992174851439020769177089624942086111776406381759197959205,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures 2 or more inhibitors than Weibo Gaming in the match. 
+
+Otherwise, it will resolve to ""Weibo Gaming"".
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,map_handicap,,,-1.5,-1.5,,manual_csv,
+1213280,146615,lol-al-wb-2026-01-20-most-drake,Series: Most drakes?,league_of_legends,esports,series_winner,Anyone's Legend,,,,73055152992901583236320957375527756196257079825414177819332529421783907537495,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures the most drakes across all games in the match. 
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming secures the most drakes across all games in the match.
+
+If both teams secure the same number of drakes across all games in the match, this market will resolve 50-50.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1213280,146615,lol-al-wb-2026-01-20-most-drake,Series: Most drakes?,league_of_legends,esports,series_winner,Weibo Gaming,,,,55964574578052691643936334354742324731799374458454622212782961343915883558202,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures the most drakes across all games in the match. 
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming secures the most drakes across all games in the match.
+
+If both teams secure the same number of drakes across all games in the match, this market will resolve 50-50.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1213281,146615,lol-al-wb-2026-01-20-most-inhibitor,Series: Most inhibitors?,league_of_legends,esports,series_winner,Anyone's Legend,,,,15202102012164311717773645166526652801280530876622186759031946084140978323918,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures the most inhibitors across all games in the match. 
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming secures the most inhibitors across all games in the match.
+
+If both teams secure the same number of inhibitors across all games in the match, this market will resolve 50-50.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1213281,146615,lol-al-wb-2026-01-20-most-inhibitor,Series: Most inhibitors?,league_of_legends,esports,series_winner,Weibo Gaming,,,,39883684437881768109346087189310051942567363836519822484376559199653225070740,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures the most inhibitors across all games in the match. 
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming secures the most inhibitors across all games in the match.
+
+If both teams secure the same number of inhibitors across all games in the match, this market will resolve 50-50.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1213282,146615,lol-al-wb-2026-01-20-drake-handicap-away-1pt5,Series: Anyone's Legend Drake Handicap (-1.5) vs Weibo Gaming (+1.5),league_of_legends,esports,map_handicap,Anyone's Legend,,-1.5,-1.5,36959779848402019363615262437762384290457660069897747397891031163990223851769,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures 2 or more drakes than Weibo Gaming in the match. 
+
+Otherwise, it will resolve to ""Weibo Gaming"".
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,map_handicap,,,-1.5,-1.5,,manual_csv,
+1213282,146615,lol-al-wb-2026-01-20-drake-handicap-away-1pt5,Series: Anyone's Legend Drake Handicap (-1.5) vs Weibo Gaming (+1.5),league_of_legends,esports,map_handicap,Weibo Gaming,,-1.5,-1.5,38063739272020204395177120336560219126685921706384993895897091228585509146995,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures 2 or more drakes than Weibo Gaming in the match. 
+
+Otherwise, it will resolve to ""Weibo Gaming"".
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,map_handicap,,,-1.5,-1.5,,manual_csv,
+1213283,146615,lol-al-wb-2026-01-20-most-nashor,Series: Most nashors?,league_of_legends,esports,series_winner,Anyone's Legend,,,,61261623756185545390635854497472372544050520749163745995783049149616026620210,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures the most nashors across all games in the match. 
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming secures the most nashors across all games in the match.
+
+If both teams secure the same number of nashors across all games in the match, this market will resolve 50-50.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1213283,146615,lol-al-wb-2026-01-20-most-nashor,Series: Most nashors?,league_of_legends,esports,series_winner,Weibo Gaming,,,,62746524641747177516372714104109300744988782191031062953610400059551199061596,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures the most nashors across all games in the match. 
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming secures the most nashors across all games in the match.
+
+If both teams secure the same number of nashors across all games in the match, this market will resolve 50-50.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1213284,146615,lol-al-wb-2026-01-20-tower-handicap-away-8pt5,Series: Anyone's Legend Tower Handicap (-8.5) vs Weibo Gaming (+8.5),league_of_legends,esports,map_handicap,Anyone's Legend,,-8.5,-8.5,31608944633118423783855399352943040343898339264713534218599070302083768048843,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures 9 or more towers than Weibo Gaming in the match. 
+
+Otherwise, it will resolve to ""Weibo Gaming"".
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,map_handicap,,,-8.5,-8.5,,manual_csv,
+1213284,146615,lol-al-wb-2026-01-20-tower-handicap-away-8pt5,Series: Anyone's Legend Tower Handicap (-8.5) vs Weibo Gaming (+8.5),league_of_legends,esports,map_handicap,Weibo Gaming,,-8.5,-8.5,30286924395023508742984668280566915886629574205553473141112360543919069585889,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures 9 or more towers than Weibo Gaming in the match. 
+
+Otherwise, it will resolve to ""Weibo Gaming"".
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,map_handicap,,,-8.5,-8.5,,manual_csv,
+1213289,146615,lol-al-wb-2026-01-20-most-tower,Series: Most towers?,league_of_legends,esports,series_winner,Anyone's Legend,,,,60612273817696843626060693150531413453736318090271789456722408812384265218182,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures the most towers across all games in the match. 
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming secures the most towers across all games in the match.
+
+If both teams secure the same number of towers across all games in the match, this market will resolve 50-50.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1213289,146615,lol-al-wb-2026-01-20-most-tower,Series: Most towers?,league_of_legends,esports,series_winner,Weibo Gaming,,,,107561246751910636250967879467583801898608224918812014266516837986235771084677,2026-01-20T09:00:00Z,2026-01-20T15:00:00Z,,,,,0.0,0.0,0.0,"This market refers to the LoL match between Anyone's Legend and Weibo Gaming in the LPL Group Ascend, scheduled for January 20 at 4:00AM ET.
+
+This market will resolve to ""Anyone's Legend"" if Anyone's Legend secures the most towers across all games in the match. 
+
+This market will resolve to ""Weibo Gaming"" if Weibo Gaming secures the most towers across all games in the match.
+
+If both teams secure the same number of towers across all games in the match, this market will resolve 50-50.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50.",,,,,league_of_legends,,,2026-01-20T09:00:00Z,Esports,league-of-legends,,series_winner,,,,,,manual_csv,
+1544453,257425,cs2-aaa-inf1-2026-03-10,Counter-Strike: against All authority vs INFURITY Gaming (BO3) - United21 Group A,counter_strike,esports,series_winner,against All authority,,,,56351191903168982107965664097689764618339110221881766011392356609261314227782,2026-03-10T11:40:00Z,2026-03-10T17:40:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between against All authority and INFURITY Gaming in the United21 Group A, initially scheduled for March 10 at 7:30AM ET.
+
+This market will resolve to ""against All authority"" if against All authority win the match against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win the match against against All authority.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-10T11:40:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1544453,257425,cs2-aaa-inf1-2026-03-10,Counter-Strike: against All authority vs INFURITY Gaming (BO3) - United21 Group A,counter_strike,esports,series_winner,INFURITY Gaming,,,,94302443707320863444280727855742218343840669692357083496640050061557456460910,2026-03-10T11:40:00Z,2026-03-10T17:40:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between against All authority and INFURITY Gaming in the United21 Group A, initially scheduled for March 10 at 7:30AM ET.
+
+This market will resolve to ""against All authority"" if against All authority win the match against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win the match against against All authority.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-10T11:40:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1544454,257425,cs2-aaa-inf1-2026-03-10-game1,Counter-Strike: against All authority vs INFURITY Gaming - Map 1 Winner,counter_strike,esports,map_winner,against All authority,1,1.0,,67014388944610500244104044837540309222870187315805961159380894037618752075531,2026-03-10T11:40:00Z,2026-03-10T17:40:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between against All authority and INFURITY Gaming in the United21 Group A, initially scheduled for March 10 at 7:30AM ET.
+
+This market will resolve to ""against All authority"" if against All authority win Map 1 against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win Map 1 against against All authority.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-10T11:40:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1544454,257425,cs2-aaa-inf1-2026-03-10-game1,Counter-Strike: against All authority vs INFURITY Gaming - Map 1 Winner,counter_strike,esports,map_winner,INFURITY Gaming,1,1.0,,63240382820208445286864419974186077684105565580908613210512521070108242267870,2026-03-10T11:40:00Z,2026-03-10T17:40:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between against All authority and INFURITY Gaming in the United21 Group A, initially scheduled for March 10 at 7:30AM ET.
+
+This market will resolve to ""against All authority"" if against All authority win Map 1 against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win Map 1 against against All authority.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-10T11:40:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1544455,257425,cs2-aaa-inf1-2026-03-10-game2,Counter-Strike: against All authority vs INFURITY Gaming - Map 2 Winner,counter_strike,esports,map_winner,against All authority,2,2.0,,89826633386483785775369502001713909604238010534788952780519051954607096302679,2026-03-10T11:40:00Z,2026-03-10T17:40:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between against All authority and INFURITY Gaming in the United21 Group A, initially scheduled for March 10 at 7:30AM ET.
+
+This market will resolve to ""against All authority"" if against All authority win Map 2 against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win Map 2 against against All authority.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-10T11:40:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1544455,257425,cs2-aaa-inf1-2026-03-10-game2,Counter-Strike: against All authority vs INFURITY Gaming - Map 2 Winner,counter_strike,esports,map_winner,INFURITY Gaming,2,2.0,,82553073610255746253931238345088869099591213612471072110250704796697259085483,2026-03-10T11:40:00Z,2026-03-10T17:40:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between against All authority and INFURITY Gaming in the United21 Group A, initially scheduled for March 10 at 7:30AM ET.
+
+This market will resolve to ""against All authority"" if against All authority win Map 2 against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win Map 2 against against All authority.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-10T11:40:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1544456,257425,cs2-aaa-inf1-2026-03-10-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Over,,2.5,,113132158240799771442230250851453556971689477412766552389050315653073225258113,2026-03-10T11:40:00Z,2026-03-10T17:40:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between against All authority and INFURITY Gaming in the United21 Group A, initially scheduled for March 10 at 7:30AM ET.
+
+This market will resolve to ""Over"" if against All authority and INFURITY Gaming play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-10T11:40:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1544456,257425,cs2-aaa-inf1-2026-03-10-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Under,,2.5,,21393844153910594523987445276645157569203216503833311246479017251419260902929,2026-03-10T11:40:00Z,2026-03-10T17:40:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between against All authority and INFURITY Gaming in the United21 Group A, initially scheduled for March 10 at 7:30AM ET.
+
+This market will resolve to ""Over"" if against All authority and INFURITY Gaming play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-10T11:40:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1544457,257425,cs2-aaa-inf1-2026-03-10-map-handicap-home-1pt5,Map Handicap: INF (-1.5) vs against All authority (+1.5),counter_strike,esports,map_handicap,INFURITY Gaming,,,-1.5,46815546669351537425163436365535676965588543173846893104366239230338434694333,2026-03-10T11:40:00Z,2026-03-10T17:40:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between against All authority and INFURITY Gaming in the United21 Group A, initially scheduled for March 10 at 7:30AM ET.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming wins 2 or more maps than against All authority in this match.
+
+Otherwise, this market will resolve to ""against All authority"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-10T11:40:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1544457,257425,cs2-aaa-inf1-2026-03-10-map-handicap-home-1pt5,Map Handicap: INF (-1.5) vs against All authority (+1.5),counter_strike,esports,map_handicap,against All authority,,,-1.5,101809231222722366864816567100826539927255125687444934695667505710051694475440,2026-03-10T11:40:00Z,2026-03-10T17:40:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between against All authority and INFURITY Gaming in the United21 Group A, initially scheduled for March 10 at 7:30AM ET.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming wins 2 or more maps than against All authority in this match.
+
+Otherwise, this market will resolve to ""against All authority"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-10T11:40:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1547768,258089,cs2-g2a-innerc-2026-03-11-map-handicap-away-1pt5,Map Handicap: G2.A (-1.5) vs Inner Circle Academy (+1.5),counter_strike,esports,map_handicap,G2 Ares,,,-1.5,22270078456717977284089664010086518412535200670920817194934377690781264066067,2026-03-11T09:10:00Z,2026-03-11T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between G2 Ares and Inner Circle Academy in the United21 Group B, initially scheduled for March 11 at 5:00AM ET.
+
+This market will resolve to ""G2 Ares"" if G2 Ares wins 2 or more maps than Inner Circle Academy in this match.
+
+Otherwise, this market will resolve to ""Inner Circle Academy"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T09:10:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1547768,258089,cs2-g2a-innerc-2026-03-11-map-handicap-away-1pt5,Map Handicap: G2.A (-1.5) vs Inner Circle Academy (+1.5),counter_strike,esports,map_handicap,Inner Circle Academy,,,-1.5,60840826547990397902509131093892923423687271824609497235714383819405619670268,2026-03-11T09:10:00Z,2026-03-11T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between G2 Ares and Inner Circle Academy in the United21 Group B, initially scheduled for March 11 at 5:00AM ET.
+
+This market will resolve to ""G2 Ares"" if G2 Ares wins 2 or more maps than Inner Circle Academy in this match.
+
+Otherwise, this market will resolve to ""Inner Circle Academy"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T09:10:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1547765,258089,cs2-g2a-innerc-2026-03-11-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Over,,2.5,,62784475361518732372929748214257866131485900814660061017083037120179108501538,2026-03-11T09:10:00Z,2026-03-11T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between G2 Ares and Inner Circle Academy in the United21 Group B, initially scheduled for March 11 at 5:00AM ET.
+
+This market will resolve to ""Over"" if G2 Ares and Inner Circle Academy play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T09:10:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1547765,258089,cs2-g2a-innerc-2026-03-11-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Under,,2.5,,72177064190681953826674550580758333130212426321149804908921815983200679689674,2026-03-11T09:10:00Z,2026-03-11T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between G2 Ares and Inner Circle Academy in the United21 Group B, initially scheduled for March 11 at 5:00AM ET.
+
+This market will resolve to ""Over"" if G2 Ares and Inner Circle Academy play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T09:10:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1547758,258089,cs2-g2a-innerc-2026-03-11,Counter-Strike: G2 Ares vs Inner Circle Academy (BO3) - United21 Group B,counter_strike,esports,series_winner,G2 Ares,,,,16885553718628748611330802616499834944169515898369170754340712015380156739756,2026-03-11T09:10:00Z,2026-03-11T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between G2 Ares and Inner Circle Academy in the United21 Group B, initially scheduled for March 11 at 5:00AM ET.
+
+This market will resolve to ""G2 Ares"" if G2 Ares win the match against Inner Circle Academy.
+
+This market will resolve to ""Inner Circle Academy"" if Inner Circle Academy win the match against G2 Ares.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T09:10:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1547758,258089,cs2-g2a-innerc-2026-03-11,Counter-Strike: G2 Ares vs Inner Circle Academy (BO3) - United21 Group B,counter_strike,esports,series_winner,Inner Circle Academy,,,,82476510443260293073235991270869370754522825431508504343966531869513224957137,2026-03-11T09:10:00Z,2026-03-11T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between G2 Ares and Inner Circle Academy in the United21 Group B, initially scheduled for March 11 at 5:00AM ET.
+
+This market will resolve to ""G2 Ares"" if G2 Ares win the match against Inner Circle Academy.
+
+This market will resolve to ""Inner Circle Academy"" if Inner Circle Academy win the match against G2 Ares.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T09:10:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1547761,258089,cs2-g2a-innerc-2026-03-11-game1,Counter-Strike: G2 Ares vs Inner Circle Academy - Map 1 Winner,counter_strike,esports,map_winner,G2 Ares,1,1.0,,77795383094777284002520603182690854873268877987884487323795356043201625859019,2026-03-11T09:10:00Z,2026-03-11T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between G2 Ares and Inner Circle Academy in the United21 Group B, initially scheduled for March 11 at 5:00AM ET.
+
+This market will resolve to ""G2 Ares"" if G2 Ares win Map 1 against Inner Circle Academy.
+
+This market will resolve to ""Inner Circle Academy"" if Inner Circle Academy win Map 1 against G2 Ares.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T09:10:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1547761,258089,cs2-g2a-innerc-2026-03-11-game1,Counter-Strike: G2 Ares vs Inner Circle Academy - Map 1 Winner,counter_strike,esports,map_winner,Inner Circle Academy,1,1.0,,21251153269991499745756497574285630525316814163994817296218752069772140169139,2026-03-11T09:10:00Z,2026-03-11T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between G2 Ares and Inner Circle Academy in the United21 Group B, initially scheduled for March 11 at 5:00AM ET.
+
+This market will resolve to ""G2 Ares"" if G2 Ares win Map 1 against Inner Circle Academy.
+
+This market will resolve to ""Inner Circle Academy"" if Inner Circle Academy win Map 1 against G2 Ares.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T09:10:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1547763,258089,cs2-g2a-innerc-2026-03-11-game2,Counter-Strike: G2 Ares vs Inner Circle Academy - Map 2 Winner,counter_strike,esports,map_winner,G2 Ares,2,2.0,,90664554878875924428044007413861609244068050767806406271276306744681994577684,2026-03-11T09:10:00Z,2026-03-11T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between G2 Ares and Inner Circle Academy in the United21 Group B, initially scheduled for March 11 at 5:00AM ET.
+
+This market will resolve to ""G2 Ares"" if G2 Ares win Map 2 against Inner Circle Academy.
+
+This market will resolve to ""Inner Circle Academy"" if Inner Circle Academy win Map 2 against G2 Ares.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T09:10:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1547763,258089,cs2-g2a-innerc-2026-03-11-game2,Counter-Strike: G2 Ares vs Inner Circle Academy - Map 2 Winner,counter_strike,esports,map_winner,Inner Circle Academy,2,2.0,,89029776936016151543260364413739776054591500135751930892857739491735652788047,2026-03-11T09:10:00Z,2026-03-11T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between G2 Ares and Inner Circle Academy in the United21 Group B, initially scheduled for March 11 at 5:00AM ET.
+
+This market will resolve to ""G2 Ares"" if G2 Ares win Map 2 against Inner Circle Academy.
+
+This market will resolve to ""Inner Circle Academy"" if Inner Circle Academy win Map 2 against G2 Ares.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T09:10:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1547825,258095,cs2-mis-np3-2026-03-11,Counter-Strike: Misa Esports vs New Project (BO3) - United21 Group B,counter_strike,esports,series_winner,Misa Esports,,,,2712029919814507292049497531465491940445553003819279065737079111875031597539,2026-03-11T11:30:00Z,2026-03-11T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Misa Esports and New Project in the United21 Group B, initially scheduled for March 11 at 7:30AM ET.
+
+This market will resolve to ""Misa Esports"" if Misa Esports win the match against New Project.
+
+This market will resolve to ""New Project"" if New Project win the match against Misa Esports.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T11:30:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1547825,258095,cs2-mis-np3-2026-03-11,Counter-Strike: Misa Esports vs New Project (BO3) - United21 Group B,counter_strike,esports,series_winner,New Project,,,,101276028198885478646941426939395698870963049072402862987161142292236071423859,2026-03-11T11:30:00Z,2026-03-11T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Misa Esports and New Project in the United21 Group B, initially scheduled for March 11 at 7:30AM ET.
+
+This market will resolve to ""Misa Esports"" if Misa Esports win the match against New Project.
+
+This market will resolve to ""New Project"" if New Project win the match against Misa Esports.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T11:30:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1547835,258095,cs2-mis-np3-2026-03-11-map-handicap-home-1pt5,Map Handicap: NP (-1.5) vs Misa Esports (+1.5),counter_strike,esports,map_handicap,New Project,,,-1.5,61741978419586447370383852357139314992094229203540998882486311251412238619290,2026-03-11T11:30:00Z,2026-03-11T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Misa Esports and New Project in the United21 Group B, initially scheduled for March 11 at 7:30AM ET.
+
+This market will resolve to ""New Project"" if New Project wins 2 or more maps than Misa Esports in this match.
+
+Otherwise, this market will resolve to ""Misa Esports"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T11:30:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1547835,258095,cs2-mis-np3-2026-03-11-map-handicap-home-1pt5,Map Handicap: NP (-1.5) vs Misa Esports (+1.5),counter_strike,esports,map_handicap,Misa Esports,,,-1.5,73972649867500680193185790592026853482257711187628858504589376048001065706900,2026-03-11T11:30:00Z,2026-03-11T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Misa Esports and New Project in the United21 Group B, initially scheduled for March 11 at 7:30AM ET.
+
+This market will resolve to ""New Project"" if New Project wins 2 or more maps than Misa Esports in this match.
+
+Otherwise, this market will resolve to ""Misa Esports"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T11:30:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1547827,258095,cs2-mis-np3-2026-03-11-game1,Counter-Strike: Misa Esports vs New Project - Map 1 Winner,counter_strike,esports,map_winner,Misa Esports,1,1.0,,64398472806017476643971616082909950756533278685342811497516612789722914952324,2026-03-11T11:30:00Z,2026-03-11T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Misa Esports and New Project in the United21 Group B, initially scheduled for March 11 at 7:30AM ET.
+
+This market will resolve to ""Misa Esports"" if Misa Esports win Map 1 against New Project.
+
+This market will resolve to ""New Project"" if New Project win Map 1 against Misa Esports.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T11:30:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1547827,258095,cs2-mis-np3-2026-03-11-game1,Counter-Strike: Misa Esports vs New Project - Map 1 Winner,counter_strike,esports,map_winner,New Project,1,1.0,,26481674456403664742748208787292774106271054752375214839698038686397721967465,2026-03-11T11:30:00Z,2026-03-11T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Misa Esports and New Project in the United21 Group B, initially scheduled for March 11 at 7:30AM ET.
+
+This market will resolve to ""Misa Esports"" if Misa Esports win Map 1 against New Project.
+
+This market will resolve to ""New Project"" if New Project win Map 1 against Misa Esports.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T11:30:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1547829,258095,cs2-mis-np3-2026-03-11-game2,Counter-Strike: Misa Esports vs New Project - Map 2 Winner,counter_strike,esports,map_winner,Misa Esports,2,2.0,,33350121183787529214786791168599235133682683069866962454524646685156795114292,2026-03-11T11:30:00Z,2026-03-11T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Misa Esports and New Project in the United21 Group B, initially scheduled for March 11 at 7:30AM ET.
+
+This market will resolve to ""Misa Esports"" if Misa Esports win Map 2 against New Project.
+
+This market will resolve to ""New Project"" if New Project win Map 2 against Misa Esports.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T11:30:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1547829,258095,cs2-mis-np3-2026-03-11-game2,Counter-Strike: Misa Esports vs New Project - Map 2 Winner,counter_strike,esports,map_winner,New Project,2,2.0,,78760508951614946639494507481999319836046471883046421113251184073453454638366,2026-03-11T11:30:00Z,2026-03-11T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Misa Esports and New Project in the United21 Group B, initially scheduled for March 11 at 7:30AM ET.
+
+This market will resolve to ""Misa Esports"" if Misa Esports win Map 2 against New Project.
+
+This market will resolve to ""New Project"" if New Project win Map 2 against Misa Esports.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T11:30:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1547831,258095,cs2-mis-np3-2026-03-11-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Over,,2.5,,83791072034899091298118750340952878001916587724383359013741968501778774160026,2026-03-11T11:30:00Z,2026-03-11T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Misa Esports and New Project in the United21 Group B, initially scheduled for March 11 at 7:30AM ET.
+
+This market will resolve to ""Over"" if Misa Esports and New Project play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T11:30:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1547831,258095,cs2-mis-np3-2026-03-11-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Under,,2.5,,101829699321775386224677886092270581705351477825625876735839344568977682674463,2026-03-11T11:30:00Z,2026-03-11T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Misa Esports and New Project in the United21 Group B, initially scheduled for March 11 at 7:30AM ET.
+
+This market will resolve to ""Over"" if Misa Esports and New Project play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-11T11:30:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1550193,258544,cs2-sng-imperi-2026-03-12,Counter-Strike: Sangal ALTERS vs Imperial Academy (BO3) - United21 Group C,counter_strike,esports,series_winner,Sangal ALTERS,,,,15631732490748325678526889420358484955636040132826746775656095190532546055234,2026-03-12T09:10:00Z,2026-03-12T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Sangal ALTERS and Imperial Academy in the United21 Group C, initially scheduled for March 12 at 5:00AM ET.
+
+This market will resolve to ""Sangal ALTERS"" if Sangal ALTERS win the match against Imperial Academy.
+
+This market will resolve to ""Imperial Academy"" if Imperial Academy win the match against Sangal ALTERS.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T09:10:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1550193,258544,cs2-sng-imperi-2026-03-12,Counter-Strike: Sangal ALTERS vs Imperial Academy (BO3) - United21 Group C,counter_strike,esports,series_winner,Imperial Academy,,,,4878105637162515715696716456413482282227155282914324632352132791562412747432,2026-03-12T09:10:00Z,2026-03-12T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Sangal ALTERS and Imperial Academy in the United21 Group C, initially scheduled for March 12 at 5:00AM ET.
+
+This market will resolve to ""Sangal ALTERS"" if Sangal ALTERS win the match against Imperial Academy.
+
+This market will resolve to ""Imperial Academy"" if Imperial Academy win the match against Sangal ALTERS.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T09:10:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1550194,258544,cs2-sng-imperi-2026-03-12-game1,Counter-Strike: Sangal ALTERS vs Imperial Academy - Map 1 Winner,counter_strike,esports,map_winner,Sangal ALTERS,1,1.0,,93417741601382100512069703789684503016372522177189634905381358106750465985572,2026-03-12T09:10:00Z,2026-03-12T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Sangal ALTERS and Imperial Academy in the United21 Group C, initially scheduled for March 12 at 5:00AM ET.
+
+This market will resolve to ""Sangal ALTERS"" if Sangal ALTERS win Map 1 against Imperial Academy.
+
+This market will resolve to ""Imperial Academy"" if Imperial Academy win Map 1 against Sangal ALTERS.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T09:10:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1550194,258544,cs2-sng-imperi-2026-03-12-game1,Counter-Strike: Sangal ALTERS vs Imperial Academy - Map 1 Winner,counter_strike,esports,map_winner,Imperial Academy,1,1.0,,77333944133812904917497999884152256326737431214502606178451085803053404943307,2026-03-12T09:10:00Z,2026-03-12T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Sangal ALTERS and Imperial Academy in the United21 Group C, initially scheduled for March 12 at 5:00AM ET.
+
+This market will resolve to ""Sangal ALTERS"" if Sangal ALTERS win Map 1 against Imperial Academy.
+
+This market will resolve to ""Imperial Academy"" if Imperial Academy win Map 1 against Sangal ALTERS.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T09:10:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1550195,258544,cs2-sng-imperi-2026-03-12-game2,Counter-Strike: Sangal ALTERS vs Imperial Academy - Map 2 Winner,counter_strike,esports,map_winner,Sangal ALTERS,2,2.0,,63784909630453446565302846044480207673737350201369833363887156472411158362137,2026-03-12T09:10:00Z,2026-03-12T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Sangal ALTERS and Imperial Academy in the United21 Group C, initially scheduled for March 12 at 5:00AM ET.
+
+This market will resolve to ""Sangal ALTERS"" if Sangal ALTERS win Map 2 against Imperial Academy.
+
+This market will resolve to ""Imperial Academy"" if Imperial Academy win Map 2 against Sangal ALTERS.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T09:10:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1550195,258544,cs2-sng-imperi-2026-03-12-game2,Counter-Strike: Sangal ALTERS vs Imperial Academy - Map 2 Winner,counter_strike,esports,map_winner,Imperial Academy,2,2.0,,78550205065383829464410699727267440499837612131567855550788588480186194297570,2026-03-12T09:10:00Z,2026-03-12T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Sangal ALTERS and Imperial Academy in the United21 Group C, initially scheduled for March 12 at 5:00AM ET.
+
+This market will resolve to ""Sangal ALTERS"" if Sangal ALTERS win Map 2 against Imperial Academy.
+
+This market will resolve to ""Imperial Academy"" if Imperial Academy win Map 2 against Sangal ALTERS.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T09:10:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1550196,258544,cs2-sng-imperi-2026-03-12-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Over,,2.5,,59084760643913397979964878088730277460660439032882024108172964873898146930085,2026-03-12T09:10:00Z,2026-03-12T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Sangal ALTERS and Imperial Academy in the United21 Group C, initially scheduled for March 12 at 5:00AM ET.
+
+This market will resolve to ""Over"" if Sangal ALTERS and Imperial Academy play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T09:10:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1550196,258544,cs2-sng-imperi-2026-03-12-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Under,,2.5,,55462974183753284846150324154657947673654415465238293561625031480313169982479,2026-03-12T09:10:00Z,2026-03-12T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Sangal ALTERS and Imperial Academy in the United21 Group C, initially scheduled for March 12 at 5:00AM ET.
+
+This market will resolve to ""Over"" if Sangal ALTERS and Imperial Academy play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T09:10:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1550197,258544,cs2-sng-imperi-2026-03-12-map-handicap-home-1pt5,Map Handicap: Imperial.A (-1.5) vs Sangal ALTERS (+1.5),counter_strike,esports,map_handicap,Imperial Academy,,,-1.5,4802745953600498162319520928386549714033815814619075665540588730253787381593,2026-03-12T09:10:00Z,2026-03-12T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Sangal ALTERS and Imperial Academy in the United21 Group C, initially scheduled for March 12 at 5:00AM ET.
+
+This market will resolve to ""Imperial Academy"" if Imperial Academy wins 2 or more maps than Sangal ALTERS in this match.
+
+Otherwise, this market will resolve to ""Sangal ALTERS"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T09:10:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1550197,258544,cs2-sng-imperi-2026-03-12-map-handicap-home-1pt5,Map Handicap: Imperial.A (-1.5) vs Sangal ALTERS (+1.5),counter_strike,esports,map_handicap,Sangal ALTERS,,,-1.5,51006231307520861191158942172575259701959604364794201247603992179414013006432,2026-03-12T09:10:00Z,2026-03-12T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between Sangal ALTERS and Imperial Academy in the United21 Group C, initially scheduled for March 12 at 5:00AM ET.
+
+This market will resolve to ""Imperial Academy"" if Imperial Academy wins 2 or more maps than Sangal ALTERS in this match.
+
+Otherwise, this market will resolve to ""Sangal ALTERS"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T09:10:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1550204,258545,cs2-lph-unity-2026-03-12,Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group C,counter_strike,esports,series_winner,LPH Gaming,,,,24021225097072667913669425440711474521848872467593672497862133805439667399838,2026-03-12T11:30:00Z,2026-03-12T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between LPH Gaming and UNiTY esports in the United21 Group C, initially scheduled for March 12 at 7:30AM ET.
+
+This market will resolve to ""LPH Gaming"" if LPH Gaming win the match against UNiTY esports.
+
+This market will resolve to ""UNiTY esports"" if UNiTY esports win the match against LPH Gaming.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T11:30:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1550204,258545,cs2-lph-unity-2026-03-12,Counter-Strike: LPH Gaming vs UNiTY esports (BO3) - United21 Group C,counter_strike,esports,series_winner,UNiTY esports,,,,17799358238006502104485805690894364759028460927031969656603299683284865941349,2026-03-12T11:30:00Z,2026-03-12T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between LPH Gaming and UNiTY esports in the United21 Group C, initially scheduled for March 12 at 7:30AM ET.
+
+This market will resolve to ""LPH Gaming"" if LPH Gaming win the match against UNiTY esports.
+
+This market will resolve to ""UNiTY esports"" if UNiTY esports win the match against LPH Gaming.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T11:30:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1550205,258545,cs2-lph-unity-2026-03-12-game1,Counter-Strike: LPH Gaming vs UNiTY esports - Map 1 Winner,counter_strike,esports,map_winner,LPH Gaming,1,1.0,,72517165433965959789226512806843175748003024438266472265497165218973879576762,2026-03-12T11:30:00Z,2026-03-12T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between LPH Gaming and UNiTY esports in the United21 Group C, initially scheduled for March 12 at 7:30AM ET.
+
+This market will resolve to ""LPH Gaming"" if LPH Gaming win Map 1 against UNiTY esports.
+
+This market will resolve to ""UNiTY esports"" if UNiTY esports win Map 1 against LPH Gaming.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T11:30:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1550205,258545,cs2-lph-unity-2026-03-12-game1,Counter-Strike: LPH Gaming vs UNiTY esports - Map 1 Winner,counter_strike,esports,map_winner,UNiTY esports,1,1.0,,92380103697767940216045860648385105107074824632769092111544049823175991927297,2026-03-12T11:30:00Z,2026-03-12T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between LPH Gaming and UNiTY esports in the United21 Group C, initially scheduled for March 12 at 7:30AM ET.
+
+This market will resolve to ""LPH Gaming"" if LPH Gaming win Map 1 against UNiTY esports.
+
+This market will resolve to ""UNiTY esports"" if UNiTY esports win Map 1 against LPH Gaming.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T11:30:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1550206,258545,cs2-lph-unity-2026-03-12-game2,Counter-Strike: LPH Gaming vs UNiTY esports - Map 2 Winner,counter_strike,esports,map_winner,LPH Gaming,2,2.0,,44503752535797244613044654138401579571673410270881346082032413582490385063587,2026-03-12T11:30:00Z,2026-03-12T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between LPH Gaming and UNiTY esports in the United21 Group C, initially scheduled for March 12 at 7:30AM ET.
+
+This market will resolve to ""LPH Gaming"" if LPH Gaming win Map 2 against UNiTY esports.
+
+This market will resolve to ""UNiTY esports"" if UNiTY esports win Map 2 against LPH Gaming.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T11:30:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1550206,258545,cs2-lph-unity-2026-03-12-game2,Counter-Strike: LPH Gaming vs UNiTY esports - Map 2 Winner,counter_strike,esports,map_winner,UNiTY esports,2,2.0,,62851821940766022986884320161695382344780044853967099704197852476959867415068,2026-03-12T11:30:00Z,2026-03-12T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between LPH Gaming and UNiTY esports in the United21 Group C, initially scheduled for March 12 at 7:30AM ET.
+
+This market will resolve to ""LPH Gaming"" if LPH Gaming win Map 2 against UNiTY esports.
+
+This market will resolve to ""UNiTY esports"" if UNiTY esports win Map 2 against LPH Gaming.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T11:30:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1550207,258545,cs2-lph-unity-2026-03-12-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Over,,2.5,,35665197710700131448825914494911264891180457329671345307944232333294472034999,2026-03-12T11:30:00Z,2026-03-12T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between LPH Gaming and UNiTY esports in the United21 Group C, initially scheduled for March 12 at 7:30AM ET.
+
+This market will resolve to ""Over"" if LPH Gaming and UNiTY esports play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T11:30:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1550207,258545,cs2-lph-unity-2026-03-12-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Under,,2.5,,3656108261596171661289041428482864380362536184917188473121264066399396154635,2026-03-12T11:30:00Z,2026-03-12T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between LPH Gaming and UNiTY esports in the United21 Group C, initially scheduled for March 12 at 7:30AM ET.
+
+This market will resolve to ""Over"" if LPH Gaming and UNiTY esports play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T11:30:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1550208,258545,cs2-lph-unity-2026-03-12-map-handicap-home-1pt5,Map Handicap: UNiTY (-1.5) vs LPH Gaming (+1.5),counter_strike,esports,map_handicap,UNiTY esports,,,-1.5,40191296620589269069862941283488884909792250282994593996667697923484830317700,2026-03-12T11:30:00Z,2026-03-12T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between LPH Gaming and UNiTY esports in the United21 Group C, initially scheduled for March 12 at 7:30AM ET.
+
+This market will resolve to ""UNiTY esports"" if UNiTY esports wins 2 or more maps than LPH Gaming in this match.
+
+Otherwise, this market will resolve to ""LPH Gaming"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T11:30:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1550208,258545,cs2-lph-unity-2026-03-12-map-handicap-home-1pt5,Map Handicap: UNiTY (-1.5) vs LPH Gaming (+1.5),counter_strike,esports,map_handicap,LPH Gaming,,,-1.5,43096950514716636135004873266421508393575770181088246119531928010416365204194,2026-03-12T11:30:00Z,2026-03-12T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between LPH Gaming and UNiTY esports in the United21 Group C, initially scheduled for March 12 at 7:30AM ET.
+
+This market will resolve to ""UNiTY esports"" if UNiTY esports wins 2 or more maps than LPH Gaming in this match.
+
+Otherwise, this market will resolve to ""LPH Gaming"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T11:30:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1550216,258546,cs2-biga-fokusr-2026-03-13,Counter-Strike: BIG Academy vs FOKUS REALITY (BO3) - United21 Group D,counter_strike,esports,series_winner,BIG Academy,,,,25928693346861371716427281827139487679294187264742933648928115264113377871810,2026-03-13T09:10:00Z,2026-03-13T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between BIG Academy and FOKUS REALITY in the United21 Group D, initially scheduled for March 13 at 5:00AM ET.
+
+This market will resolve to ""BIG Academy"" if BIG Academy win the match against FOKUS REALITY.
+
+This market will resolve to ""FOKUS REALITY"" if FOKUS REALITY win the match against BIG Academy.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T09:10:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1550216,258546,cs2-biga-fokusr-2026-03-13,Counter-Strike: BIG Academy vs FOKUS REALITY (BO3) - United21 Group D,counter_strike,esports,series_winner,FOKUS REALITY,,,,30332146390048921227468946979072873218656371999224973455362750170581218501769,2026-03-13T09:10:00Z,2026-03-13T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between BIG Academy and FOKUS REALITY in the United21 Group D, initially scheduled for March 13 at 5:00AM ET.
+
+This market will resolve to ""BIG Academy"" if BIG Academy win the match against FOKUS REALITY.
+
+This market will resolve to ""FOKUS REALITY"" if FOKUS REALITY win the match against BIG Academy.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T09:10:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1550217,258546,cs2-biga-fokusr-2026-03-13-game1,Counter-Strike: BIG Academy vs FOKUS REALITY - Map 1 Winner,counter_strike,esports,map_winner,BIG Academy,1,1.0,,50738037936953210714486596942770378014080234863642558182022407108948638710118,2026-03-13T09:10:00Z,2026-03-13T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between BIG Academy and FOKUS REALITY in the United21 Group D, initially scheduled for March 13 at 5:00AM ET.
+
+This market will resolve to ""BIG Academy"" if BIG Academy win Map 1 against FOKUS REALITY.
+
+This market will resolve to ""FOKUS REALITY"" if FOKUS REALITY win Map 1 against BIG Academy.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T09:10:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1550217,258546,cs2-biga-fokusr-2026-03-13-game1,Counter-Strike: BIG Academy vs FOKUS REALITY - Map 1 Winner,counter_strike,esports,map_winner,FOKUS REALITY,1,1.0,,100894161652508759817694949936085062712643573721253064156584972070801891479760,2026-03-13T09:10:00Z,2026-03-13T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between BIG Academy and FOKUS REALITY in the United21 Group D, initially scheduled for March 13 at 5:00AM ET.
+
+This market will resolve to ""BIG Academy"" if BIG Academy win Map 1 against FOKUS REALITY.
+
+This market will resolve to ""FOKUS REALITY"" if FOKUS REALITY win Map 1 against BIG Academy.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T09:10:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1550218,258546,cs2-biga-fokusr-2026-03-13-game2,Counter-Strike: BIG Academy vs FOKUS REALITY - Map 2 Winner,counter_strike,esports,map_winner,BIG Academy,2,2.0,,56872131586478583602301176431345338244094453680688337475165455765945287408162,2026-03-13T09:10:00Z,2026-03-13T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between BIG Academy and FOKUS REALITY in the United21 Group D, initially scheduled for March 13 at 5:00AM ET.
+
+This market will resolve to ""BIG Academy"" if BIG Academy win Map 2 against FOKUS REALITY.
+
+This market will resolve to ""FOKUS REALITY"" if FOKUS REALITY win Map 2 against BIG Academy.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T09:10:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1550218,258546,cs2-biga-fokusr-2026-03-13-game2,Counter-Strike: BIG Academy vs FOKUS REALITY - Map 2 Winner,counter_strike,esports,map_winner,FOKUS REALITY,2,2.0,,92300174591781535774568948408493351494838162367591202067807904371240080776971,2026-03-13T09:10:00Z,2026-03-13T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between BIG Academy and FOKUS REALITY in the United21 Group D, initially scheduled for March 13 at 5:00AM ET.
+
+This market will resolve to ""BIG Academy"" if BIG Academy win Map 2 against FOKUS REALITY.
+
+This market will resolve to ""FOKUS REALITY"" if FOKUS REALITY win Map 2 against BIG Academy.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T09:10:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1550219,258546,cs2-biga-fokusr-2026-03-13-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Over,,2.5,,100170333619326799109784219462630421700247155617980021277620817212135462392478,2026-03-13T09:10:00Z,2026-03-13T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between BIG Academy and FOKUS REALITY in the United21 Group D, initially scheduled for March 13 at 5:00AM ET.
+
+This market will resolve to ""Over"" if BIG Academy and FOKUS REALITY play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T09:10:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1550219,258546,cs2-biga-fokusr-2026-03-13-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Under,,2.5,,113063708633170559648391399799718566884558640704379613925669978572202039225705,2026-03-13T09:10:00Z,2026-03-13T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between BIG Academy and FOKUS REALITY in the United21 Group D, initially scheduled for March 13 at 5:00AM ET.
+
+This market will resolve to ""Over"" if BIG Academy and FOKUS REALITY play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T09:10:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1550220,258546,cs2-biga-fokusr-2026-03-13-map-handicap-away-1pt5,Map Handicap: BIG.A (-1.5) vs FOKUS REALITY (+1.5),counter_strike,esports,map_handicap,BIG Academy,,,-1.5,6513278093981402039959413318218200163392198521818765320182932930836470794160,2026-03-13T09:10:00Z,2026-03-13T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between BIG Academy and FOKUS REALITY in the United21 Group D, initially scheduled for March 13 at 5:00AM ET.
+
+This market will resolve to ""BIG Academy"" if BIG Academy wins 2 or more maps than FOKUS REALITY in this match.
+
+Otherwise, this market will resolve to ""FOKUS REALITY"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T09:10:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1550220,258546,cs2-biga-fokusr-2026-03-13-map-handicap-away-1pt5,Map Handicap: BIG.A (-1.5) vs FOKUS REALITY (+1.5),counter_strike,esports,map_handicap,FOKUS REALITY,,,-1.5,106719309418801322940099868187717573629479606431978383519613975823212775013869,2026-03-13T09:10:00Z,2026-03-13T15:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between BIG Academy and FOKUS REALITY in the United21 Group D, initially scheduled for March 13 at 5:00AM ET.
+
+This market will resolve to ""BIG Academy"" if BIG Academy wins 2 or more maps than FOKUS REALITY in this match.
+
+Otherwise, this market will resolve to ""FOKUS REALITY"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T09:10:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1550227,258547,cs2-b8acad-ksm-2026-03-13,Counter-Strike: B8 Academy vs KUUSAMO.gg (BO3) - United21 Group D,counter_strike,esports,series_winner,B8 Academy,,,,54756008365115002172699951623562234883315286027792271432150328717061797457722,2026-03-13T11:30:00Z,2026-03-13T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between B8 Academy and KUUSAMO.gg in the United21 Group D, initially scheduled for March 13 at 7:30AM ET.
+
+This market will resolve to ""B8 Academy"" if B8 Academy win the match against KUUSAMO.gg.
+
+This market will resolve to ""KUUSAMO.gg"" if KUUSAMO.gg win the match against B8 Academy.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T11:30:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1550227,258547,cs2-b8acad-ksm-2026-03-13,Counter-Strike: B8 Academy vs KUUSAMO.gg (BO3) - United21 Group D,counter_strike,esports,series_winner,KUUSAMO.gg,,,,73810193881381948362700404725850089435023776716294095265883145482197189239987,2026-03-13T11:30:00Z,2026-03-13T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between B8 Academy and KUUSAMO.gg in the United21 Group D, initially scheduled for March 13 at 7:30AM ET.
+
+This market will resolve to ""B8 Academy"" if B8 Academy win the match against KUUSAMO.gg.
+
+This market will resolve to ""KUUSAMO.gg"" if KUUSAMO.gg win the match against B8 Academy.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T11:30:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1550228,258547,cs2-b8acad-ksm-2026-03-13-game1,Counter-Strike: B8 Academy vs KUUSAMO.gg - Map 1 Winner,counter_strike,esports,map_winner,B8 Academy,1,1.0,,74585441460080976421387422747758219752582381807997998598035473679199311175263,2026-03-13T11:30:00Z,2026-03-13T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between B8 Academy and KUUSAMO.gg in the United21 Group D, initially scheduled for March 13 at 7:30AM ET.
+
+This market will resolve to ""B8 Academy"" if B8 Academy win Map 1 against KUUSAMO.gg.
+
+This market will resolve to ""KUUSAMO.gg"" if KUUSAMO.gg win Map 1 against B8 Academy.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T11:30:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1550228,258547,cs2-b8acad-ksm-2026-03-13-game1,Counter-Strike: B8 Academy vs KUUSAMO.gg - Map 1 Winner,counter_strike,esports,map_winner,KUUSAMO.gg,1,1.0,,30084237054211191980738221693033735138074918086856858639718992981747733479755,2026-03-13T11:30:00Z,2026-03-13T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between B8 Academy and KUUSAMO.gg in the United21 Group D, initially scheduled for March 13 at 7:30AM ET.
+
+This market will resolve to ""B8 Academy"" if B8 Academy win Map 1 against KUUSAMO.gg.
+
+This market will resolve to ""KUUSAMO.gg"" if KUUSAMO.gg win Map 1 against B8 Academy.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T11:30:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1550229,258547,cs2-b8acad-ksm-2026-03-13-game2,Counter-Strike: B8 Academy vs KUUSAMO.gg - Map 2 Winner,counter_strike,esports,map_winner,B8 Academy,2,2.0,,101228426068377262120484159952348706359243408910111187830763908996959768936601,2026-03-13T11:30:00Z,2026-03-13T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between B8 Academy and KUUSAMO.gg in the United21 Group D, initially scheduled for March 13 at 7:30AM ET.
+
+This market will resolve to ""B8 Academy"" if B8 Academy win Map 2 against KUUSAMO.gg.
+
+This market will resolve to ""KUUSAMO.gg"" if KUUSAMO.gg win Map 2 against B8 Academy.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T11:30:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1550229,258547,cs2-b8acad-ksm-2026-03-13-game2,Counter-Strike: B8 Academy vs KUUSAMO.gg - Map 2 Winner,counter_strike,esports,map_winner,KUUSAMO.gg,2,2.0,,18955014914595880661783006244956140302988106656400982988936676242485251149890,2026-03-13T11:30:00Z,2026-03-13T15:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between B8 Academy and KUUSAMO.gg in the United21 Group D, initially scheduled for March 13 at 7:30AM ET.
+
+This market will resolve to ""B8 Academy"" if B8 Academy win Map 2 against KUUSAMO.gg.
+
+This market will resolve to ""KUUSAMO.gg"" if KUUSAMO.gg win Map 2 against B8 Academy.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T11:30:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1550230,258547,cs2-b8acad-ksm-2026-03-13-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Over,,2.5,,103822625974509948441804878895183144504656464253903723748784791679277831568963,2026-03-13T11:30:00Z,2026-03-13T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between B8 Academy and KUUSAMO.gg in the United21 Group D, initially scheduled for March 13 at 7:30AM ET.
+
+This market will resolve to ""Over"" if B8 Academy and KUUSAMO.gg play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T11:30:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1550230,258547,cs2-b8acad-ksm-2026-03-13-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Under,,2.5,,46920007019530818125491109975541789943782859429813634165239599631712666518059,2026-03-13T11:30:00Z,2026-03-13T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between B8 Academy and KUUSAMO.gg in the United21 Group D, initially scheduled for March 13 at 7:30AM ET.
+
+This market will resolve to ""Over"" if B8 Academy and KUUSAMO.gg play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T11:30:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1550231,258547,cs2-b8acad-ksm-2026-03-13-map-handicap-away-1pt5,Map Handicap: B8 Academy (-1.5) vs KUUSAMO.gg (+1.5),counter_strike,esports,map_handicap,B8 Academy,,,-1.5,15380352684363503847312955659495911430139839398089392772135413123822007285928,2026-03-13T11:30:00Z,2026-03-13T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between B8 Academy and KUUSAMO.gg in the United21 Group D, initially scheduled for March 13 at 7:30AM ET.
+
+This market will resolve to ""B8 Academy"" if B8 Academy wins 2 or more maps than KUUSAMO.gg in this match.
+
+Otherwise, this market will resolve to ""KUUSAMO.gg"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T11:30:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1550231,258547,cs2-b8acad-ksm-2026-03-13-map-handicap-away-1pt5,Map Handicap: B8 Academy (-1.5) vs KUUSAMO.gg (+1.5),counter_strike,esports,map_handicap,KUUSAMO.gg,,,-1.5,19318360046095509560213088272154622786678834619166822220633006904746526956685,2026-03-13T11:30:00Z,2026-03-13T17:30:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike match between B8 Academy and KUUSAMO.gg in the United21 Group D, initially scheduled for March 13 at 7:30AM ET.
+
+This market will resolve to ""B8 Academy"" if B8 Academy wins 2 or more maps than KUUSAMO.gg in this match.
+
+Otherwise, this market will resolve to ""KUUSAMO.gg"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-13T11:30:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1556802,260312,cs2-sta6-inf1-2026-03-14,Counter-Strike: STATE vs INFURITY Gaming (BO3) - United21 Group A,counter_strike,esports,series_winner,STATE,,,,58774090232823936866060317874000109844133268556667063871657244792950367955051,2026-03-14T09:15:00Z,2026-03-14T15:15:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Winners match between STATE and INFURITY Gaming in the United21 Group A, initially scheduled for March 14 at 5:00AM ET.
+
+This market will resolve to ""STATE"" if STATE win the match against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win the match against STATE.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T09:15:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1556802,260312,cs2-sta6-inf1-2026-03-14,Counter-Strike: STATE vs INFURITY Gaming (BO3) - United21 Group A,counter_strike,esports,series_winner,INFURITY Gaming,,,,102304868786696330379009065006427731509024120413888854182209953679177622257853,2026-03-14T09:15:00Z,2026-03-14T15:15:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Winners match between STATE and INFURITY Gaming in the United21 Group A, initially scheduled for March 14 at 5:00AM ET.
+
+This market will resolve to ""STATE"" if STATE win the match against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win the match against STATE.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T09:15:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1556803,260312,cs2-sta6-inf1-2026-03-14-game1,Counter-Strike: STATE vs INFURITY Gaming - Map 1 Winner,counter_strike,esports,map_winner,STATE,1,1.0,,6440517671844589924120248672657732912980648359653044810392681524198767843692,2026-03-14T09:15:00Z,2026-03-14T15:15:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Winners match between STATE and INFURITY Gaming in the United21 Group A, initially scheduled for March 14 at 5:00AM ET.
+
+This market will resolve to ""STATE"" if STATE win Map 1 against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win Map 1 against STATE.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T09:15:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1556803,260312,cs2-sta6-inf1-2026-03-14-game1,Counter-Strike: STATE vs INFURITY Gaming - Map 1 Winner,counter_strike,esports,map_winner,INFURITY Gaming,1,1.0,,32218087705626457170090600639404592188255626292543034077320196819337544474748,2026-03-14T09:15:00Z,2026-03-14T15:15:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Winners match between STATE and INFURITY Gaming in the United21 Group A, initially scheduled for March 14 at 5:00AM ET.
+
+This market will resolve to ""STATE"" if STATE win Map 1 against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win Map 1 against STATE.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T09:15:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1556804,260312,cs2-sta6-inf1-2026-03-14-game2,Counter-Strike: STATE vs INFURITY Gaming - Map 2 Winner,counter_strike,esports,map_winner,STATE,2,2.0,,65128033913272619660643865350169684926858849949215492449996856804399434760549,2026-03-14T09:15:00Z,2026-03-14T15:15:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Winners match between STATE and INFURITY Gaming in the United21 Group A, initially scheduled for March 14 at 5:00AM ET.
+
+This market will resolve to ""STATE"" if STATE win Map 2 against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win Map 2 against STATE.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T09:15:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1556804,260312,cs2-sta6-inf1-2026-03-14-game2,Counter-Strike: STATE vs INFURITY Gaming - Map 2 Winner,counter_strike,esports,map_winner,INFURITY Gaming,2,2.0,,88455688132483293384338642994421886866035885081090166146556553368152719726110,2026-03-14T09:15:00Z,2026-03-14T15:15:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Winners match between STATE and INFURITY Gaming in the United21 Group A, initially scheduled for March 14 at 5:00AM ET.
+
+This market will resolve to ""STATE"" if STATE win Map 2 against INFURITY Gaming.
+
+This market will resolve to ""INFURITY Gaming"" if INFURITY Gaming win Map 2 against STATE.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T09:15:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1556805,260312,cs2-sta6-inf1-2026-03-14-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Over,,2.5,,46842731493239912116986547479847585969624962510651108088196315205132730593865,2026-03-14T09:15:00Z,2026-03-14T15:15:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Winners match between STATE and INFURITY Gaming in the United21 Group A, initially scheduled for March 14 at 5:00AM ET.
+
+This market will resolve to ""Over"" if STATE and INFURITY Gaming play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T09:15:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1556805,260312,cs2-sta6-inf1-2026-03-14-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Under,,2.5,,30462591972817125887954183632203480970980037733312580676528820986989755961318,2026-03-14T09:15:00Z,2026-03-14T15:15:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Winners match between STATE and INFURITY Gaming in the United21 Group A, initially scheduled for March 14 at 5:00AM ET.
+
+This market will resolve to ""Over"" if STATE and INFURITY Gaming play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T09:15:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1556806,260312,cs2-sta6-inf1-2026-03-14-map-handicap-away-1pt5,Map Handicap: STA (-1.5) vs INFURITY Gaming (+1.5),counter_strike,esports,map_handicap,STATE,,,-1.5,42659086932079076744184308899223732712339795164086425965630356754410370855341,2026-03-14T09:15:00Z,2026-03-14T15:15:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Winners match between STATE and INFURITY Gaming in the United21 Group A, initially scheduled for March 14 at 5:00AM ET.
+
+This market will resolve to ""STATE"" if STATE wins 2 or more maps than INFURITY Gaming in this match.
+
+Otherwise, this market will resolve to ""INFURITY Gaming"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T09:15:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1556806,260312,cs2-sta6-inf1-2026-03-14-map-handicap-away-1pt5,Map Handicap: STA (-1.5) vs INFURITY Gaming (+1.5),counter_strike,esports,map_handicap,INFURITY Gaming,,,-1.5,46737187378445646869370905136536869118869707959873261309602155003014956009448,2026-03-14T09:15:00Z,2026-03-14T15:15:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Winners match between STATE and INFURITY Gaming in the United21 Group A, initially scheduled for March 14 at 5:00AM ET.
+
+This market will resolve to ""STATE"" if STATE wins 2 or more maps than INFURITY Gaming in this match.
+
+Otherwise, this market will resolve to ""INFURITY Gaming"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T09:15:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1556818,260314,cs2-navij1-aaa-2026-03-14-map-handicap-away-1pt5,Map Handicap: NAVI.J (-1.5) vs against All authority (+1.5),counter_strike,esports,map_handicap,NAVI Junior,,,-1.5,48206285275824290341641262579781392306811232473564293395251249323621115962872,2026-03-14T11:50:00Z,2026-03-14T17:50:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Elimination match between NAVI Junior and against All authority in the United21 Group A, initially scheduled for March 14 at 7:30AM ET.
+
+This market will resolve to ""NAVI Junior"" if NAVI Junior wins 2 or more maps than against All authority in this match.
+
+Otherwise, this market will resolve to ""against All authority"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T11:50:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1556818,260314,cs2-navij1-aaa-2026-03-14-map-handicap-away-1pt5,Map Handicap: NAVI.J (-1.5) vs against All authority (+1.5),counter_strike,esports,map_handicap,against All authority,,,-1.5,39958093523813687944437566631823088268645550109011681046107771922257406108288,2026-03-14T11:50:00Z,2026-03-14T17:50:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Elimination match between NAVI Junior and against All authority in the United21 Group A, initially scheduled for March 14 at 7:30AM ET.
+
+This market will resolve to ""NAVI Junior"" if NAVI Junior wins 2 or more maps than against All authority in this match.
+
+Otherwise, this market will resolve to ""against All authority"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T11:50:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1556814,260314,cs2-navij1-aaa-2026-03-14,Counter-Strike: NAVI Junior vs against All authority (BO3) - United21 Group A,counter_strike,esports,series_winner,NAVI Junior,,,,20896907495355584142778684377492675199125315350522490230576508833993726844753,2026-03-14T11:50:00Z,2026-03-14T17:50:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Elimination match between NAVI Junior and against All authority in the United21 Group A, initially scheduled for March 14 at 7:30AM ET.
+
+This market will resolve to ""NAVI Junior"" if NAVI Junior win the match against against All authority.
+
+This market will resolve to ""against All authority"" if against All authority win the match against NAVI Junior.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T11:50:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1556814,260314,cs2-navij1-aaa-2026-03-14,Counter-Strike: NAVI Junior vs against All authority (BO3) - United21 Group A,counter_strike,esports,series_winner,against All authority,,,,83876903426062824046481617628435298948967707321317293909082345830146005245338,2026-03-14T11:50:00Z,2026-03-14T17:50:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Elimination match between NAVI Junior and against All authority in the United21 Group A, initially scheduled for March 14 at 7:30AM ET.
+
+This market will resolve to ""NAVI Junior"" if NAVI Junior win the match against against All authority.
+
+This market will resolve to ""against All authority"" if against All authority win the match against NAVI Junior.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T11:50:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1556815,260314,cs2-navij1-aaa-2026-03-14-game1,Counter-Strike: NAVI Junior vs against All authority - Map 1 Winner,counter_strike,esports,map_winner,NAVI Junior,1,1.0,,55199154100291619583151042652487973101033617137195556333578526577366212887801,2026-03-14T11:50:00Z,2026-03-14T17:50:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Elimination match between NAVI Junior and against All authority in the United21 Group A, initially scheduled for March 14 at 7:30AM ET.
+
+This market will resolve to ""NAVI Junior"" if NAVI Junior win Map 1 against against All authority.
+
+This market will resolve to ""against All authority"" if against All authority win Map 1 against NAVI Junior.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T11:50:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1556815,260314,cs2-navij1-aaa-2026-03-14-game1,Counter-Strike: NAVI Junior vs against All authority - Map 1 Winner,counter_strike,esports,map_winner,against All authority,1,1.0,,92311758252042091818575484970810856400125449754671486746923805683709891681741,2026-03-14T11:50:00Z,2026-03-14T17:50:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Elimination match between NAVI Junior and against All authority in the United21 Group A, initially scheduled for March 14 at 7:30AM ET.
+
+This market will resolve to ""NAVI Junior"" if NAVI Junior win Map 1 against against All authority.
+
+This market will resolve to ""against All authority"" if against All authority win Map 1 against NAVI Junior.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T11:50:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1556816,260314,cs2-navij1-aaa-2026-03-14-game2,Counter-Strike: NAVI Junior vs against All authority - Map 2 Winner,counter_strike,esports,map_winner,NAVI Junior,2,2.0,,72452053784051569286646149434105010596074230106361303304463994171013725179150,2026-03-14T11:50:00Z,2026-03-14T17:50:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Elimination match between NAVI Junior and against All authority in the United21 Group A, initially scheduled for March 14 at 7:30AM ET.
+
+This market will resolve to ""NAVI Junior"" if NAVI Junior win Map 2 against against All authority.
+
+This market will resolve to ""against All authority"" if against All authority win Map 2 against NAVI Junior.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T11:50:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1556816,260314,cs2-navij1-aaa-2026-03-14-game2,Counter-Strike: NAVI Junior vs against All authority - Map 2 Winner,counter_strike,esports,map_winner,against All authority,2,2.0,,89575557354035993321812552610558211119241932421729901329347891639258736828063,2026-03-14T11:50:00Z,2026-03-14T17:50:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Elimination match between NAVI Junior and against All authority in the United21 Group A, initially scheduled for March 14 at 7:30AM ET.
+
+This market will resolve to ""NAVI Junior"" if NAVI Junior win Map 2 against against All authority.
+
+This market will resolve to ""against All authority"" if against All authority win Map 2 against NAVI Junior.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T11:50:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1556817,260314,cs2-navij1-aaa-2026-03-14-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Over,,2.5,,87835119634126856978480831841192774375075485572348208386322662377037074060339,2026-03-14T11:50:00Z,2026-03-14T17:50:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Elimination match between NAVI Junior and against All authority in the United21 Group A, initially scheduled for March 14 at 7:30AM ET.
+
+This market will resolve to ""Over"" if NAVI Junior and against All authority play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T11:50:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1556817,260314,cs2-navij1-aaa-2026-03-14-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Under,,2.5,,76746796724714814055670584289005453931769188329072531884032709777570249100173,2026-03-14T11:50:00Z,2026-03-14T17:50:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Elimination match between NAVI Junior and against All authority in the United21 Group A, initially scheduled for March 14 at 7:30AM ET.
+
+This market will resolve to ""Over"" if NAVI Junior and against All authority play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-14T11:50:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1565178,262495,cs2-c0ki-r2-2026-03-12,Counter-Strike: c0kistas vs R2 Esports Club (BO3) - Aorus League LATAM Group A,counter_strike,esports,series_winner,c0kistas,,,,52499980651003854626012671931491108649756500219809706129729839508092319230864,2026-03-12T19:10:00Z,2026-03-13T01:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Decider match between c0kistas and R2 Esports Club in the Aorus League LATAM Group A, initially scheduled for March 12 at 3:00PM ET.
+
+This market will resolve to ""c0kistas"" if c0kistas win the match against R2 Esports Club.
+
+This market will resolve to ""R2 Esports Club"" if R2 Esports Club win the match against c0kistas.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T19:10:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1565178,262495,cs2-c0ki-r2-2026-03-12,Counter-Strike: c0kistas vs R2 Esports Club (BO3) - Aorus League LATAM Group A,counter_strike,esports,series_winner,R2 Esports Club,,,,44794737014680682379174950590687636042489574328276688880228401400984688195288,2026-03-12T19:10:00Z,2026-03-13T01:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Decider match between c0kistas and R2 Esports Club in the Aorus League LATAM Group A, initially scheduled for March 12 at 3:00PM ET.
+
+This market will resolve to ""c0kistas"" if c0kistas win the match against R2 Esports Club.
+
+This market will resolve to ""R2 Esports Club"" if R2 Esports Club win the match against c0kistas.
+
+If the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. 
+
+If the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T19:10:00Z,Esports,counter-strike,,series_winner,,,,,,manual_csv,
+1565179,262495,cs2-c0ki-r2-2026-03-12-game1,Counter-Strike: c0kistas vs R2 Esports Club - Map 1 Winner,counter_strike,esports,map_winner,c0kistas,1,1.0,,83131190533158069067977272509644381218727838110288653098613500028388689213108,2026-03-12T19:10:00Z,2026-03-13T01:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Decider match between c0kistas and R2 Esports Club in the Aorus League LATAM Group A, initially scheduled for March 12 at 3:00PM ET.
+
+This market will resolve to ""c0kistas"" if c0kistas win Map 1 against R2 Esports Club.
+
+This market will resolve to ""R2 Esports Club"" if R2 Esports Club win Map 1 against c0kistas.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T19:10:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1565179,262495,cs2-c0ki-r2-2026-03-12-game1,Counter-Strike: c0kistas vs R2 Esports Club - Map 1 Winner,counter_strike,esports,map_winner,R2 Esports Club,1,1.0,,78563404502266859410929335865585407287467469030265871510920375236147405073130,2026-03-12T19:10:00Z,2026-03-13T01:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Decider match between c0kistas and R2 Esports Club in the Aorus League LATAM Group A, initially scheduled for March 12 at 3:00PM ET.
+
+This market will resolve to ""c0kistas"" if c0kistas win Map 1 against R2 Esports Club.
+
+This market will resolve to ""R2 Esports Club"" if R2 Esports Club win Map 1 against c0kistas.
+
+If the match begins but is not completed, and Map 1 is concluded with a winner determined, this market will resolve based on the completed Map 1. 
+
+If Map 1 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T19:10:00Z,Esports,counter-strike,,map_winner,,,1.0,,1,manual_csv,
+1565180,262495,cs2-c0ki-r2-2026-03-12-game2,Counter-Strike: c0kistas vs R2 Esports Club - Map 2 Winner,counter_strike,esports,map_winner,c0kistas,2,2.0,,36358923684784012391671039978036431785965831936621543693914252579081702615711,2026-03-12T19:10:00Z,2026-03-13T01:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Decider match between c0kistas and R2 Esports Club in the Aorus League LATAM Group A, initially scheduled for March 12 at 3:00PM ET.
+
+This market will resolve to ""c0kistas"" if c0kistas win Map 2 against R2 Esports Club.
+
+This market will resolve to ""R2 Esports Club"" if R2 Esports Club win Map 2 against c0kistas.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T19:10:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1565180,262495,cs2-c0ki-r2-2026-03-12-game2,Counter-Strike: c0kistas vs R2 Esports Club - Map 2 Winner,counter_strike,esports,map_winner,R2 Esports Club,2,2.0,,103129460586419622339954650692980604909085176368369264964139827403637597961867,2026-03-12T19:10:00Z,2026-03-13T01:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Decider match between c0kistas and R2 Esports Club in the Aorus League LATAM Group A, initially scheduled for March 12 at 3:00PM ET.
+
+This market will resolve to ""c0kistas"" if c0kistas win Map 2 against R2 Esports Club.
+
+This market will resolve to ""R2 Esports Club"" if R2 Esports Club win Map 2 against c0kistas.
+
+If the match begins but is not completed, and Map 2 is concluded with a winner determined, this market will resolve based on the completed Map 2. 
+
+If Map 2 is not completed for any reason, this market will resolve 50-50. 
+
+If the match is canceled (not played at all) or is delayed beyond 7 days from the scheduled date without play beginning, this market will resolve 50-50. 
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T19:10:00Z,Esports,counter-strike,,map_winner,,,2.0,,2,manual_csv,
+1565181,262495,cs2-c0ki-r2-2026-03-12-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Over,,2.5,,64081219872958813874618809581778435035235544728817133382389744208440632516272,2026-03-12T19:10:00Z,2026-03-13T01:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Decider match between c0kistas and R2 Esports Club in the Aorus League LATAM Group A, initially scheduled for March 12 at 3:00PM ET.
+
+This market will resolve to ""Over"" if c0kistas and R2 Esports Club play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T19:10:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1565181,262495,cs2-c0ki-r2-2026-03-12-total-games-2pt5,Games Total: O/U 2.5,counter_strike,esports,total_maps,Under,,2.5,,23726301235029977591151632152290963448126565961148262701188937775687734116194,2026-03-12T19:10:00Z,2026-03-13T01:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Decider match between c0kistas and R2 Esports Club in the Aorus League LATAM Group A, initially scheduled for March 12 at 3:00PM ET.
+
+This market will resolve to ""Over"" if c0kistas and R2 Esports Club play 3 or more maps in this series.
+
+If fewer than 3 maps are played, this market will resolve to ""Under"".
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the total, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T19:10:00Z,Esports,counter-strike,,total_maps,,,2.5,,,manual_csv,
+1565182,262495,cs2-c0ki-r2-2026-03-12-map-handicap-away-1pt5,Map Handicap: c0ki (-1.5) vs R2 Esports Club (+1.5),counter_strike,esports,map_handicap,c0kistas,,,-1.5,6387398470117265371428843045976390630920762171374364582721628025636949634229,2026-03-12T19:10:00Z,2026-03-13T01:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Decider match between c0kistas and R2 Esports Club in the Aorus League LATAM Group A, initially scheduled for March 12 at 3:00PM ET.
+
+This market will resolve to ""c0kistas"" if c0kistas wins 2 or more maps than R2 Esports Club in this match.
+
+Otherwise, this market will resolve to ""R2 Esports Club"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T19:10:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,
+1565182,262495,cs2-c0ki-r2-2026-03-12-map-handicap-away-1pt5,Map Handicap: c0ki (-1.5) vs R2 Esports Club (+1.5),counter_strike,esports,map_handicap,R2 Esports Club,,,-1.5,110617090138294677519383305426404382791094275252249140576753592894965162373578,2026-03-12T19:10:00Z,2026-03-13T01:10:00Z,,,,,0.0,0.0,0.0,"This market refers to the Counter-Strike Decider match between c0kistas and R2 Esports Club in the Aorus League LATAM Group A, initially scheduled for March 12 at 3:00PM ET.
+
+This market will resolve to ""c0kistas"" if c0kistas wins 2 or more maps than R2 Esports Club in this match.
+
+Otherwise, this market will resolve to ""R2 Esports Club"". 
+
+Maps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.
+
+If the match is canceled (not played at all for any reason), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50. 
+
+If the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. 
+
+If the match ends due to the clinching map being forfeited this will count as a completed match.
+
+The resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",,,,,counter_strike,,,2026-03-12T19:10:00Z,Esports,counter-strike,,map_handicap,,,,-1.5,,manual_csv,

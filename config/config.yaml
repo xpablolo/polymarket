@@ -7,6 +7,21 @@ polymarket:
   gamma_base_url: https://gamma-api.polymarket.com
   clob_base_url: https://clob.polymarket.com
   clob_ws_url: wss://ws-subscriptions-clob.polymarket.com/ws/market
+websocket:
+  enabled: true
+  clob_ws_url: wss://ws-subscriptions-clob.polymarket.com/ws/market
+  connect_timeout: 10
+  message_timeout: 10
+  max_reconnects: 2
+  reconnect_backoff: 1.0
+  heartbeat_interval: 30
+  raw_logging_enabled: true
+  processed_logging_enabled: true
+  max_messages_default: 500
+  max_duration_seconds_default: 300
+  reconciliation_enabled: true
+  reconciliation_interval_seconds: 30
+  reconciliation_max_tokens: 20
 strategy:
   min_edge_net: 0.01
   max_spread: 0.10
@@ -18,6 +33,25 @@ execution:
   delay_seconds: 0.0
   strict_backtest: true
   allow_partial_fills: true
+
+fees:
+  default_taker_fee_rate: 0.0
+  sports_taker_fee_rate: 0.03
+  maker_fee_rate: 0.0
+paper_preview:
+  use_taker_fee: true
+  slippage_buffer: 0.0
+  min_net_edge_after_fee: 0.02
+  require_review_for_would_open_buy: false
+lifecycle:
+  max_odds_age_seconds: 300
+  max_provider_collect_age_seconds: 300
+  max_book_age_seconds: 90
+  max_ws_state_age_seconds: 90
+  max_reconciliation_age_seconds: 90
+  max_fair_value_age_seconds: 300
+  max_ready_csv_age_seconds: 600
+
 risk:
   max_notional_per_trade: 250.0
   max_position_per_market: 1000.0
@@ -41,3 +75,137 @@ data_collection:
   retry_backoff_seconds: 1.0
   clob_snapshot_limit: 200
   polling_interval_seconds: 5
+
+odds_provider:
+  default_bookmaker_selection_mode: priority
+  bookmaker_priority:
+    - pinnacle
+    - williamhill
+    - betonlineag
+    - coolbet
+    - casumo
+    - mybookieag
+  max_bookmakers_per_event: 5
+  max_overround: 0.08
+  football_sport_keys:
+    - soccer_epl
+    - soccer_spain_la_liga
+    - soccer_germany_bundesliga
+    - soccer_italy_serie_a
+    - soccer_france_ligue_one
+    - soccer_uefa_champs_league
+    - soccer_uefa_europa_league
+    - soccer_usa_mls
+  multi_league_markets:
+    - h2h
+    - totals
+  multi_league_regions:
+    - uk
+    - eu
+  multi_league_odds_format: decimal
+  multi_league_bookmaker_selection_mode: priority
+
+matching:
+  max_time_diff_minutes_reliable: 180
+  max_time_diff_minutes_enddate_fallback: 1440
+  allow_enddate_fallback_if_name_strong: true
+  require_orderbook_for_provider_matching: true
+
+
+esports:
+  research_only: true
+  default_provider: the_odds_api
+  provider_sport_keys: auto
+  markets:
+    - h2h
+    - spreads
+    - totals
+  regions:
+    - uk
+    - eu
+    - us
+  odds_format: decimal
+  bookmaker_selection_mode: priority
+  market_limit: 500
+  orderbook_limit: 200
+  ws_duration_seconds: 0
+  supported_market_subtypes:
+    - series_winner
+    - map_winner
+    - total_maps
+    - map_handicap
+  safety:
+    trading_enabled: false
+    broker_enabled: false
+    authenticated_polymarket_enabled: false
+
+esports_providers:
+  priority:
+    - oddspapi
+    - opticodds
+    - pandascore
+    - abios
+  oddspapi:
+    enabled: true
+    env_key: ODDS_PAPI_KEY
+    base_url: null
+    mode: auto
+    supported_games: [counter_strike, league_of_legends, dota2, valorant, call_of_duty, rocket_league]
+  opticodds:
+    enabled: true
+    env_key: OPTICODDS_API_KEY
+    base_url: null
+    mode: auto
+  pandascore:
+    enabled: true
+    env_key: PANDASCORE_TOKEN
+    base_url: null
+    mode: auto
+  abios:
+    enabled: true
+    env_key: ABIOS_API_KEY
+    base_url: null
+    mode: auto
+  discovery:
+    use_mock_if_no_key: true
+    fail_real_if_no_key: true
+    never_print_keys: true
+  markets:
+    supported_subtypes: [series_winner, map_winner, total_maps, map_handicap]
+    unsupported_subtypes: [player_props, first_blood, round_props, pistol_round, correct_score, tournament_winner, outright, unknown]
+
+
+near_certain:
+  cache_enabled: true
+  cache_path: data/cache/near_certain_alert_cache.sqlite
+  dedupe_window_hours: 48
+  min_price: 0.97
+  max_price: 0.995
+  min_volume_24h: 0
+  min_total_volume: 10000
+  min_liquidity: 1000
+  min_depth_top: 100
+  min_net_return: 0.005
+  max_days_to_expiry: 14
+  min_hours_to_expiry: 1
+  max_spread: 0.03
+  estimated_slippage_per_share: 0.0
+  include_categories: [economics, finance, crypto, politics, weather, sports, other]
+  exclude_categories: [culture, entertainment]
+  keyword_groups:
+    macro: [cpi, inflation, fed, fomc, rate cut, interest rate, unemployment, gdp, jobs report, payroll]
+    crypto: [bitcoin, btc, ethereum, eth, crypto, sec, etf, binance, coinbase]
+    weather: [hurricane, temperature, rain, snow, noaa, weather, storm, landfall]
+    resolution: [resolve, resolution, official, source, deadline, expiry, settlement]
+near_certain_watch:
+  default_duration_minutes: 60
+  default_interval_seconds: 300
+  print_top_n: 10
+  refresh_terminal: false
+  show_deltas: true
+  show_health: true
+  show_rejections: true
+  save_rejected: true
+  session_reports_enabled: true
+  warn_if_runtime_exceeds_interval: true
+  persistent_seen_fraction: 0.5

@@ -1,141 +1,344 @@
-# Polymarket Sports Research
+# Polymarket Sports & Crypto Research
 
-Professional Python 3.11+ scaffold for **research, backtesting, and paper trading only** around sports/football markets on Polymarket.
+Research-only Python toolkit for studying public Polymarket sports/crypto markets, external odds, order-book behavior, and forward paper simulations.
 
-> **Safety line:** this project does **not** implement real trading, order signing, wallets, private keys, authenticated endpoints, or `.env` secrets. Everything under `execution/` and `paper/` is mock-safe/paper-only.
+> **Hard safety boundary:** this repository is for research, diagnostics, backtests, and paper simulations only. It does **not** contain wallet code, private-key handling, authenticated trading, real order placement, broker integration, or live execution claims.
 
-## What this is
+## Motivation
 
-- Public Gamma sports/events/markets collection scaffolding.
-- Public CLOB orderbook client helpers for read-only market data.
-- External odds comparison and simple fair-value strategies.
-- Paper broker, risk checks, fill models, fees/slippage, and backtesting.
-- Research modules/notebooks for calibration, CLV, event studies, and market quality.
-- Storage facade with DuckDB/Parquet orientation and dependency-light JSONL fallback for tests/smoke.
+The project exists to answer a simple but important research question: can public market data reveal repeatable market microstructure patterns worth studying before any real execution is even considered?
 
-## Quick start
+Current research lines include:
 
-No install is required for tests/smoke when running from the repo root because `pyproject.toml` configures `pythonpath = ["src"]` for pytest and the CLI can use `PYTHONPATH=src`.
+1. **BTC 5-minute Up/Down overreaction monitor**
+   - Discovers BTC 5m Polymarket windows.
+   - Captures Chainlink BTC/USD open price (`K` / price-to-beat).
+   - Tracks early-window Polymarket order books.
+   - Detects first-minute overreaction thresholds.
+   - Runs paper-only normalization exits using ask-based entry and bid-based exit.
+   - Shows a local live dashboard for monitoring one selected paper strategy plus research comparisons.
+
+2. **Sports market research**
+   - Public Gamma/CLOB market discovery.
+   - Football market matching against external odds snapshots.
+   - Market-quality, fair-value, and candidate diagnostics.
+
+3. **Near-certain and smart-wallet research**
+   - Offline/public-data scanners and reports.
+   - No private endpoints and no execution layer.
+
+The point is to build a reproducible research base that can be continued from multiple machines without losing structure, assumptions, or safety constraints.
+
+## What this is not
+
+This is **not** a trading bot.
+
+- No wallet.
+- No private keys.
+- No authentication for Polymarket trading.
+- No order signing.
+- No real orders.
+- No broker integration.
+- No PnL claims from real execution.
+
+Paper simulations are intentionally conservative:
+
+- Paper entries use the **top ask**.
+- Paper exits and marks use the **top bid**.
+- $100 notional is simulated only when top ask size is enough.
+- Rejected paper signals are tracked separately and not counted as filled trades.
+
+## Repository structure
+
+```text
+polymarket_sports_research/
+├── config/
+│   ├── config.yaml          # Main runtime config and safety flags
+│   ├── markets.yaml         # Market universe filters / notes
+│   ├── strategies.yaml      # Strategy and paper-risk defaults
+│   ├── logging.yaml         # Logging config template
+│   └── default.yaml         # Legacy scaffold defaults
+│
+├── data/
+│   ├── examples/            # Small committed fixtures/examples
+│   ├── manual_odds/         # Small curated/manual odds inputs
+│   ├── raw/                 # Generated public data, ignored except .gitkeep
+│   ├── processed/           # Generated processed data, ignored except .gitkeep
+│   ├── reports/             # Generated reports/dashboards/state, ignored except .gitkeep
+│   ├── cache/               # Local cache, ignored except .gitkeep
+│   ├── interim/             # Local intermediate files, ignored except .gitkeep
+│   ├── paper_trades/        # Local paper outputs, ignored except .gitkeep
+│   └── parquet/             # Local parquet outputs, ignored except .gitkeep
+│
+├── docs/                    # Research notes and project snapshots
+├── notebooks/               # Exploratory notebooks
+├── scripts/                 # CLI wrappers and live monitors
+├── src/pm_sports/
+│   ├── backtesting/         # Backtest engine and metrics
+│   ├── clients/             # Public-data clients: Gamma/CLOB/RTDS/odds mocks
+│   ├── dashboard/           # Dashboard helpers
+│   ├── data/                # Loaders, schemas, market universe tools
+│   ├── execution/           # Paper broker/fill/risk primitives only
+│   ├── math/                # Odds/probability helpers
+│   ├── models/              # Model-facing package paths / re-exports
+│   ├── paper/               # Paper runner/logger/report extension points
+│   ├── research/
+│   │   ├── crypto_5m/       # BTC 5m Up/Down overreaction research module
+│   │   ├── esports/         # Esports market research
+│   │   ├── near_certain/    # Near-certain scanner/reporting research
+│   │   └── smart_wallets/   # Public-data smart-wallet research
+│   ├── strategies/          # Fair-value/no-arb/research strategy skeletons
+│   ├── cli.py               # Main Typer CLI
+│   ├── config.py            # Effective config loading
+│   └── storage.py           # DuckDB/Parquet with JSONL fallback
+│
+└── tests/                   # Offline unit/integration tests
+```
+
+## Main BTC 5m research module
+
+Location:
+
+```text
+src/pm_sports/research/crypto_5m/
+```
+
+Key files:
+
+```text
+discovery.py       # Finds current/next BTC 5m Up/Down markets
+orderbook.py       # Fetches and normalizes CLOB book snapshots
+rtds.py            # Reads Polymarket RTDS BTC feeds
+k_capture.py       # Reliable Chainlink open-price capture per 5m window
+price_to_beat.py   # K / price-to-beat helpers
+overreaction.py    # Early overreaction detector and signal schema
+paper.py           # Paper-only signal fills, positions, normalization exits, summaries
+diagnostics.py     # Early-window extremes, near misses, threshold sweeps
+store.py           # CSV/JSONL artifact writing
+reports.py         # Summary/report helpers
+schemas.py         # Dataclasses and shared types
+```
+
+Primary live monitor:
 
 ```bash
-python3 -m pip install -r requirements.txt  # optional/full runtime deps
+PYTHONPATH=src python3 scripts/watch_crypto_5m_overreaction_live.py
+```
+
+By default, the live monitor is still research-only and paper-only. It can host a local dashboard and write local artifacts under `data/reports/crypto_5m/overreaction/...`.
+
+Useful explicit run:
+
+```bash
+PYTHONPATH=src python3 scripts/watch_crypto_5m_overreaction_live.py \
+  --duration-minutes 30 \
+  --refresh-seconds 1 \
+  --poll-orderbook-seconds 1 \
+  --output-dir data/reports/crypto_5m/overreaction/live_watch
+```
+
+Observer / replay-oriented runner:
+
+```bash
+PYTHONPATH=src python3 scripts/run_crypto_5m_overreaction_observer.py \
+  --duration-minutes 15 \
+  --output-dir data/reports/crypto_5m/overreaction/smoke \
+  --poll-orderbook-seconds 1 \
+  --use-rtds \
+  --debug
+```
+
+Replay an existing run:
+
+```bash
+PYTHONPATH=src python3 scripts/run_crypto_5m_overreaction_observer.py \
+  --analyze-existing-run data/reports/crypto_5m/overreaction/smoke \
+  --debug
+```
+
+## Local dashboard behavior
+
+The BTC 5m live monitor can generate:
+
+- `dashboard_local_live.html` — self-contained local live dashboard.
+- `dashboard.html` — optional server-style dashboard.
+- `live_state.json` — current machine-readable state.
+- `report_local.html` — self-contained final report.
+- `paper_trades.csv` — paper positions and exits.
+- `paper_strategy_exit_summary.csv` — strategy/exit-policy summary.
+- `paper_exit_summary.json` — summary JSON.
+
+These are generated artifacts and are intentionally ignored by Git.
+
+The dashboard separates two concepts:
+
+- **Live Simulation Mode:** one selected paper strategy and exit policy, shown like a live cockpit.
+- **Research Mode:** counterfactual comparison of thresholds and exit policies. These are not simultaneous real trades.
+
+## Setup on a new computer
+
+```bash
+git clone <repo-url>
+cd polymarket_sports_research
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r requirements.txt
+```
+
+Optional editable install:
+
+```bash
+python3 -m pip install -e .
+```
+
+Environment file:
+
+```bash
+cp .env.example .env
+```
+
+Only add read-only provider keys if needed, for example external odds-provider research. Never commit `.env`.
+
+## Common commands
+
+Run all tests:
+
+```bash
 python3 -m pytest
+```
+
+Run the BTC 5m suite:
+
+```bash
+python3 -m pytest \
+  tests/test_crypto_5m_discovery.py \
+  tests/test_crypto_5m_orderbook.py \
+  tests/test_crypto_5m_price_to_beat.py \
+  tests/test_crypto_5m_overreaction.py \
+  tests/test_crypto_5m_diagnostics.py \
+  tests/test_crypto_5m_k_capture.py \
+  tests/test_crypto_5m_paper.py \
+  tests/test_crypto_5m_live_watch.py
+```
+
+Run CLI smoke test:
+
+```bash
 PYTHONPATH=src python3 -m pm_sports.cli smoke-test
 ```
 
-## CLI commands
-
-All data commands are **public/read-only market data**. They use unauthenticated Gamma/CLOB endpoints only: no wallet, no private keys, no API keys, no order signing, no real orders, and no live paper-trading loop. `config/config.yaml` remains the source of truth and must keep `paper_mode: true` plus `live_trading_enabled: false`.
+Collect public/read-only market data:
 
 ```bash
-# mock-only; no internet
-PYTHONPATH=src python3 -m pm_sports.cli smoke-test
-
-# public Gamma market/event data -> data/raw + data/processed + .meta.json sidecars
 PYTHONPATH=src python3 -m pm_sports.cli collect-markets \
   --sports-only \
   --football-only \
-  --market-limit 100 \
-  --min-liquidity 0 \
-  --min-volume-24h 0
+  --market-limit 100
+```
 
-# public CLOB GET /book snapshots for stored market universe -> data/raw + data/processed + .meta.json sidecars
+Collect public/read-only order books:
+
+```bash
 PYTHONPATH=src python3 -m pm_sports.cli collect-orderbooks \
   --sports-only \
   --football-only \
   --market-limit 100 \
-  --orderbook-limit 50 \
-  --min-liquidity 0 \
-  --min-volume-24h 0
-
-# quality CSV/Markdown from latest stored universe/orderbooks -> data/reports + .meta.json for CSV artifacts
-PYTHONPATH=src python3 -m pm_sports.cli market-quality
-
-# bounded public/read-only end-to-end smoke
-PYTHONPATH=src python3 -m pm_sports.cli real-data-smoke-test --market-limit 50 --orderbook-limit 10
-
-# other safe mock/report commands
-PYTHONPATH=src python3 -m pm_sports.cli backtest
-PYTHONPATH=src python3 -m pm_sports.cli report
-PYTHONPATH=src python3 -m pm_sports.cli paper
+  --orderbook-limit 50
 ```
 
-Notes:
+Generate market quality report:
 
-- There is no live collection mode or live flag. Collection is always public/read-only market data; `--dry-run` only prints what would happen.
-- `--sports-only`, `--football-only`, `--market-limit`, `--orderbook-limit`, `--min-liquidity`, and `--min-volume-24h` override only the current run's effective config and are recorded in artifact sidecars.
-- Script wrappers exist under `scripts/` for the same flows, but the canonical documented interface is `python3 -m pm_sports.cli ...`.
+```bash
+PYTHONPATH=src python3 -m pm_sports.cli market-quality
+```
 
-## Project structure
+Run a bounded public/read-only real-data smoke test:
+
+```bash
+PYTHONPATH=src python3 -m pm_sports.cli real-data-smoke-test --market-limit 50 --orderbook-limit 10
+```
+
+## Collaboration across multiple computers
+
+Recommended workflow:
+
+```bash
+git status
+git pull --rebase origin <branch>
+# work locally
+git status
+python3 -m pytest tests/test_crypto_5m_live_watch.py  # or the relevant suite
+git add <files>
+git commit -m "type: short description"
+git push origin <branch>
+```
+
+Use conventional commit style, for example:
 
 ```text
-config/
-  config.yaml            Single source of truth for runtime config, risk, fills, and safety flags
-  markets.yaml           Market universe filters and collection notes
-  strategies.yaml        Strategy/paper-risk defaults
-  logging.yaml           Stdlib logging config template
-  default.yaml           Legacy scaffold defaults kept for compatibility
-
-data/
-  raw/ interim/ processed/ paper_trades/ reports/  # .gitkeep only; outputs ignored
-
-notebooks/
-  01_market_universe.ipynb
-  02_odds_calibration.ipynb
-  02_orderbook_quality.ipynb
-  03_external_fair_value.ipynb
-  03_strategy_backtest.ipynb
-  04_calibration_alpha.ipynb
-  04_event_study.ipynb
-  05_paper_results.ipynb
-  05_paper_trading_report.ipynb
-
-src/pm_sports/
-  cli.py settings.py logging_utils.py
-  clients/               Gamma/CLOB/WS/odds clients and mocks
-  data/                  Requested data package paths; reuses core schemas/storage
-  models/                Requested model package paths; re-exports existing math modules
-  execution/             Paper broker, fill models, fees, slippage, risk
-  strategies/            Fair value, no-arb, calibration/event/MM skeletons
-  backtesting/           Engine, metrics, P&L, replay, reports
-  paper/                 Paper runner/logger/report extension points
-  research/              Calibration, CLV, event study, market quality helpers
-
-tests/                   Core tests plus exact requested test filenames
+docs: expand project readme
+feat: add btc 5m k-capture diagnostics
+fix: correct paper fill rejection summary
+chore: update git ignore rules
 ```
 
+Do not commit:
 
-## Reproducible config
+- `.env` or secrets.
+- `.venv/`.
+- `data/raw/`, `data/processed/`, `data/reports/`, `data/cache/` outputs.
+- Live dashboard state from one machine.
+- Large generated snapshots unless intentionally curated as fixtures.
 
-`config/config.yaml` is the runtime source of truth. `pm_sports.config.load_effective_config()` loads it, applies only the explicit legacy environment overrides (`PM_SPORTS_DATA_DIR`, `PM_SPORTS_GAMMA_BASE_URL`, `PM_SPORTS_CLOB_BASE_URL`, `PM_SPORTS_CLOB_WS_URL`), and produces a stable `config_hash`.
+If a generated artifact is useful for future research, reduce it to a small fixture under `data/examples/` or document it under `docs/` instead of committing full raw runs.
 
-Backtest and smoke reports print the effective config and hash so a run can be reproduced later. Safety flags must remain paper-only: `paper_mode: true` and `live_trading_enabled: false`.
+## Data policy
 
-## Storage
+Committed data should be small, reproducible, and safe:
 
-`pm_sports.storage.Storage` exposes:
+- Good to commit: fixtures, mock responses, small curated CSV examples, documentation.
+- Usually not commit: full raw public-data dumps, live snapshots, local reports, dashboard state, cache files.
+- Never commit: private keys, API keys, auth tokens, wallet material.
 
-- `save_markets` / `load_markets`
-- `save_orderbooks` / `load_orderbooks`
-- `save_external_odds` / `load_external_odds`
-- `save_signals` / `load_signals`
-- `save_trades` / `load_trades`
-- `connect` and `query` for DuckDB users
+This keeps the repo cloneable from several machines without moving gigabytes of local runtime data.
 
-With `duckdb` installed it writes Parquet files through DuckDB. In a minimal environment it writes JSONL fallback files so tests and smoke can still run.
+## Safety checks before pushing
 
-## Official Polymarket docs referenced by the scaffold
+Before pushing from any computer:
 
-- [API introduction](https://docs.polymarket.com/api-reference/introduction)
-- [Fetching data quickstart](https://docs.polymarket.com/quickstart/fetching-data)
-- [List markets](https://docs.polymarket.com/api-reference/markets/list-markets)
-- [Get order book](https://docs.polymarket.com/api-reference/market-data/get-order-book)
-- [Trading/orderbook data](https://docs.polymarket.com/trading/orderbook)
-- [Markets/events concepts](https://docs.polymarket.com/concepts/markets-events)
+```bash
+git status --short
+git diff --cached --stat
+git ls-files .env .env.*
+```
 
-## TODOs
+The last command should not show local secret files, except `.env.example` if intentionally tracked.
 
-- Choose target sports/leagues and harden Gamma tag/league mapping.
-- Add deterministic historical replay fixtures from public snapshots only if they preserve the no-real-trading boundary.
-- Replace mock external odds with licensed provider exports or curated CSV snapshots.
-- Expand event-impact models for injuries/news/kickoff while preserving the no-real-trading boundary.
+Optional local scan for suspicious secret names:
+
+```bash
+grep -RIn --exclude-dir=.git --exclude-dir=.venv \
+  -E "(PRIVATE_KEY|SECRET|API_KEY|AUTH_TOKEN|WALLET|MNEMONIC)" .
+```
+
+Review any matches before committing. Some matches are expected in documentation/tests, but secrets themselves should never appear.
+
+## Current safety status
+
+The project is designed to stay inside the research boundary:
+
+- Public Gamma/CLOB/RTDS endpoints for market data.
+- Read-only external odds-provider support.
+- Paper-only simulations with explicit fillability checks.
+- Local reports/dashboards ignored by Git.
+- `.env` ignored; `.env.example` is the only environment template intended for Git.
+
+## Next research steps
+
+Near-term useful directions:
+
+1. Accumulate more BTC 5m forward paper data across sessions.
+2. Separate clean fillable signals from rejected/unclean observations.
+3. Compare normalization exit policies without treating counterfactual exits as simultaneous trades.
+4. Improve data-quality annotations around K capture, stale feeds, and order-book gaps.
+5. Only after enough forward evidence exists, consider a separate fair-value research module — still paper-only.

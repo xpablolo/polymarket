@@ -1,0 +1,53 @@
+[
+  {
+    "id": "mock-arsenal-fulham-2026-05-02",
+    "sport_key": "soccer_epl",
+    "sport_title": "Premier League",
+    "commence_time": "2026-05-02T16:30:00Z",
+    "home_team": "Arsenal",
+    "away_team": "Fulham",
+    "bookmakers": [
+      {
+        "key": "mockbook_uk",
+        "title": "MockBook UK",
+        "last_update": "2026-05-01T19:30:41Z",
+        "markets": [
+          {
+            "key": "h2h",
+            "last_update": "2026-05-01T19:30:41Z",
+            "outcomes": [
+              {"name": "Arsenal", "price": 1.55},
+              {"name": "Draw", "price": 6.0},
+              {"name": "Fulham", "price": 6.0}
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mock-leeds-burnley-2026-05-01",
+    "sport_key": "soccer_epl",
+    "sport_title": "Premier League",
+    "commence_time": "2026-05-01T19:00:00Z",
+    "home_team": "Leeds",
+    "away_team": "Burnley",
+    "bookmakers": [
+      {
+        "key": "mockbook_uk",
+        "title": "MockBook UK",
+        "last_update": "2026-05-01T19:30:41Z",
+        "markets": [
+          {
+            "key": "totals",
+            "last_update": "2026-05-01T19:30:41Z",
+            "outcomes": [
+              {"name": "Over", "price": 1.71, "point": 2.5},
+              {"name": "Under", "price": 2.1, "point": 2.5}
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -13,10 +13,21 @@ markets:
     - Public Gamma/CLOB data only.
     - Fill league/sport filters before running any real research collection.
   football_aliases:
+    arsenal fc: arsenal
+    brentford fc: brentford
+    brighton: brighton and hove albion
+    brighton & hove albion: brighton and hove albion
+    brighton and hove albion fc: brighton and hove albion
+    burnley fc: burnley
+    fulham fc: fulham
+    leeds: leeds united
+    leeds united fc: leeds united
     man city: manchester city
     manchester city fc: manchester city
     man utd: manchester united
     man united: manchester united
+    newcastle: newcastle united
+    newcastle united fc: newcastle united
     real madrid cf: real madrid
     real madrid c.f.: real madrid
     bayern munich: bayern munich
@@ -24,3 +35,30 @@ markets:
     bayern münchen: bayern munich
     inter milan: internazionale
     inter: internazionale
+    sunderland afc: sunderland
+    west ham: west ham united
+    west ham united fc: west ham united
+    wolves: wolverhampton wanderers
+    wolverhampton: wolverhampton wanderers
+    wolverhampton wanderers fc: wolverhampton wanderers
+
+  esports_aliases:
+    navi: natus vincere
+    natus vincere: natus vincere
+    g2: g2 esports
+    g2 esports: g2 esports
+    faze: faze clan
+    faze clan: faze clan
+    t1: t1
+    gen g: geng
+    gen.g: geng
+    geng: geng
+    cloud9: cloud9
+    c9: cloud9
+  esports_games:
+    cs2: counter_strike_2
+    counter strike: counter_strike_2
+    league of legends: league_of_legends
+    lol: league_of_legends
+    dota 2: dota_2
+    valorant: valorant

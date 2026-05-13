@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import math
+import re
+import unicodedata
 from collections import defaultdict
 from collections.abc import Iterable, Mapping
 from typing import Any
@@ -40,6 +42,9 @@ def normalize_external_market_type(value: str) -> str:
         "over/under": "over_under",
         "total": "over_under",
         "totals": "over_under",
+        "spread": "spread",
+        "handicap": "handicap",
+        "asian_handicap": "handicap",
         "to_advance": "to_advance",
         "advance": "to_advance",
         "tournament_winner": "tournament_winner",
@@ -112,23 +117,66 @@ def devig_multiplicative(odds: Mapping[str, float] | Iterable[float], odds_forma
 
 
 def external_odds_group_key(row: Mapping[str, Any]) -> tuple[Any, ...]:
-    """Stable grouping key for one bookmaker's external market."""
-    event_id = row.get("event_id_external") or ""
-    if not event_id:
-        event_id = "|".join(
-            str(row.get(field, "")).strip().lower()
-            for field in ("event_name", "home_team", "away_team", "start_time", "sport", "league")
-        )
+    """Stable bookmaker-scoped grouping key for one external market.
+
+    The key deliberately includes bookmaker/source/provider fields so the same
+    outcome appearing at two bookmakers is not treated as a duplicate.
+    """
+    market_type = normalize_external_market_type(str(row.get("market_type", "")))
+    line = _norm_group_line(row.get("line")) if market_type == "over_under" else ""
+    handicap = _norm_group_line(row.get("handicap")) if market_type in {"spread", "handicap"} else str(row.get("handicap", "")).strip().lower()
     return (
-        event_id,
+        normalize_event_name(str(row.get("normalized_event_name") or row.get("event_name") or "")),
+        str(row.get("start_time") or "").strip(),
         str(row.get("sport", "")).strip().lower(),
         str(row.get("league", "")).strip().lower(),
-        normalize_external_market_type(str(row.get("market_type", ""))),
-        str(row.get("bookmaker", "")).strip().lower(),
+        market_type,
+        str(row.get("bookmaker_key") or row.get("group_bookmaker") or row.get("bookmaker") or "").strip().lower(),
         str(row.get("period", "")).strip().lower(),
-        str(row.get("line", "")).strip().lower(),
-        str(row.get("handicap", "")).strip().lower(),
+        line,
+        handicap,
+        str(row.get("source") or row.get("provider") or "").strip().lower(),
     )
+
+
+def external_group_id(row: Mapping[str, Any]) -> str:
+    return "|".join(str(part) for part in external_odds_group_key(row))
+
+
+def normalize_event_name(value: str) -> str:
+    text = unicodedata.normalize("NFKD", str(value or ""))
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    text = text.lower()
+    text = re.sub(r"[^a-z0-9]+", " ", text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def _norm_group_line(value: Any) -> str:
+    try:
+        if value in (None, ""):
+            return ""
+        return f"{float(value):g}"
+    except (TypeError, ValueError):
+        return str(value or "").strip().lower()
+
+
+def enrich_external_group_fields(row: Mapping[str, Any]) -> dict[str, Any]:
+    enriched = dict(row)
+    enriched["market_type"] = normalize_external_market_type(str(enriched.get("market_type", "")))
+    enriched["provider"] = str(enriched.get("provider") or enriched.get("source") or "").strip()
+    enriched["provider_event_id"] = str(enriched.get("provider_event_id") or enriched.get("event_id_external") or "").strip()
+    enriched["normalized_event_name"] = normalize_event_name(str(enriched.get("normalized_event_name") or enriched.get("event_name") or ""))
+    enriched["group_bookmaker"] = str(enriched.get("group_bookmaker") or enriched.get("bookmaker_key") or enriched.get("bookmaker") or "").strip()
+    enriched["group_market_type"] = enriched["market_type"]
+    enriched["group_line"] = _norm_group_line(enriched.get("line")) if enriched["market_type"] == "over_under" else ""
+    enriched["external_group_id"] = external_group_id(enriched)
+    enriched.setdefault("group_valid", "")
+    enriched.setdefault("group_warning", "")
+    enriched.setdefault("devig_prob_by_bookmaker", "")
+    enriched.setdefault("bookmaker_overround", "")
+    enriched.setdefault("bookmaker_selected", "")
+    enriched.setdefault("selection_reason", "")
+    return enriched
 
 
 def devig_external_odds_rows(rows: Iterable[Mapping[str, Any]]) -> list[dict[str, Any]]:
@@ -140,7 +188,7 @@ def devig_external_odds_rows(rows: Iterable[Mapping[str, Any]]) -> list[dict[str
     materialized = [dict(row) for row in rows]
     groups: dict[tuple[Any, ...], list[dict[str, Any]]] = defaultdict(list)
     for row in materialized:
-        row["market_type"] = normalize_external_market_type(str(row.get("market_type", "")))
+        row.update(enrich_external_group_fields(row))
         groups[external_odds_group_key(row)].append(row)
 
     output: list[dict[str, Any]] = []
@@ -167,9 +215,15 @@ def devig_external_odds_rows(rows: Iterable[Mapping[str, Any]]) -> list[dict[str
             enriched = dict(row)
             enriched["implied_prob_raw"] = raw_prob
             enriched["implied_prob_devigged"] = (raw_prob / total_raw) if valid_group and raw_prob is not None else None
+            enriched["devig_prob_by_bookmaker"] = enriched["implied_prob_devigged"]
             enriched["overround"] = overround_value
+            enriched["bookmaker_overround"] = overround_value
             enriched["valid_market_group"] = valid_group
+            enriched["group_valid"] = valid_group
             enriched["warning"] = "; ".join(warnings)
+            enriched["group_warning"] = "; ".join(warnings)
+            enriched.setdefault("bookmaker_selected", "")
+            enriched.setdefault("selection_reason", "")
             output.append(enriched)
     return output
 
@@ -182,23 +236,23 @@ def _external_group_warnings(rows: list[Mapping[str, Any]]) -> list[str]:
     outcomes = [str(row.get("outcome", "")).strip().lower() for row in rows if str(row.get("outcome", "")).strip()]
     unique_outcomes = set(outcomes)
     if len(unique_outcomes) != len(outcomes):
-        warnings.append("duplicate outcome in market group")
+        warnings.append("DUPLICATE_OUTCOME_WITHIN_BOOKMAKER_GROUP")
     if market_type == "1x2":
         if len(unique_outcomes) != 3 or "draw" not in unique_outcomes:
-            warnings.append("incomplete 1X2 market group")
+            warnings.append("MARKET_GROUP_INCOMPLETE: incomplete 1X2 market group")
     elif market_type in {"two_way", "over_under", "to_advance", "next_goal"}:
         if len(unique_outcomes) != 2:
-            warnings.append(f"incomplete {market_type} market group")
+            warnings.append(f"MARKET_GROUP_INCOMPLETE: incomplete {market_type} market group")
     elif market_type == "match_winner":
         if "draw" in unique_outcomes and len(unique_outcomes) != 3:
-            warnings.append("incomplete match_winner three-way market group")
+            warnings.append("MARKET_GROUP_INCOMPLETE: incomplete match_winner three-way market group")
         elif "draw" not in unique_outcomes and len(unique_outcomes) != 2:
-            warnings.append("incomplete match_winner two-way market group")
+            warnings.append("MARKET_GROUP_INCOMPLETE: incomplete match_winner two-way market group")
     elif market_type == "tournament_winner":
         if len(unique_outcomes) < 2:
-            warnings.append("incomplete tournament_winner market group")
+            warnings.append("MARKET_GROUP_INCOMPLETE: incomplete tournament_winner market group")
     else:
-        warnings.append(f"unsupported market_type {market_type}")
+        warnings.append(f"UNKNOWN_MARKET_TYPE:{market_type}")
     return warnings
 
 

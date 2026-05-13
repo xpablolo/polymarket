@@ -1,0 +1,66 @@
+[
+  {
+    "provider_event_id": "oddspapi-cs2-001",
+    "game_key": "counter_strike",
+    "game_title": "counter_strike",
+    "league": "BLAST Premier",
+    "tournament": "BLAST Premier",
+    "event_name": "Natus Vincere vs G2 Esports",
+    "team_a": "Natus Vincere",
+    "team_b": "G2 Esports",
+    "start_time": "2026-05-03T18:00:00Z",
+    "markets": [],
+    "teams": [
+      "Natus Vincere",
+      "G2 Esports"
+    ]
+  },
+  {
+    "provider_event_id": "oddspapi-lol-001",
+    "game_key": "league_of_legends",
+    "game_title": "league_of_legends",
+    "league": "LCK",
+    "tournament": "LCK",
+    "event_name": "T1 vs Gen.G",
+    "team_a": "T1",
+    "team_b": "Gen.G",
+    "start_time": "2026-05-04T10:00:00Z",
+    "markets": [],
+    "teams": [
+      "T1",
+      "Gen.G"
+    ]
+  },
+  {
+    "provider_event_id": "oddspapi-dota-001",
+    "game_key": "dota2",
+    "game_title": "dota2",
+    "league": "DreamLeague",
+    "tournament": "DreamLeague",
+    "event_name": "Team Liquid vs Team Spirit",
+    "team_a": "Team Liquid",
+    "team_b": "Team Spirit",
+    "start_time": "2026-05-05T16:00:00Z",
+    "markets": [],
+    "teams": [
+      "Team Liquid",
+      "Team Spirit"
+    ]
+  },
+  {
+    "provider_event_id": "oddspapi-val-001",
+    "game_key": "valorant",
+    "game_title": "valorant",
+    "league": "VCT",
+    "tournament": "VCT",
+    "event_name": "Sentinels vs Fnatic",
+    "team_a": "Sentinels",
+    "team_b": "Fnatic",
+    "start_time": "2026-05-06T20:00:00Z",
+    "markets": [],
+    "teams": [
+      "Sentinels",
+      "Fnatic"
+    ]
+  }
+]

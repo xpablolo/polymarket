@@ -15,6 +15,7 @@ from typing import Any
 from pm_sports.clients.polymarket_gamma import PolymarketGammaClient
 from pm_sports.config import EffectiveConfig
 from pm_sports.data.artifact_metadata import write_artifact_metadata
+from pm_sports.data.football_market_parsing import parse_football_market_terms
 from pm_sports.schemas import Market
 
 NO_FOOTBALL_MARKETS_MESSAGE = "no football markets found under current query/config"
@@ -103,6 +104,8 @@ _MARKET_TYPES = {
     "player_market",
     "top_goalscorer",
     "correct_score",
+    "spread",
+    "handicap",
     "unknown",
 }
 
@@ -305,6 +308,7 @@ def normalize_market(raw: dict[str, Any], *, event: dict[str, Any] | None = None
     )
     sport = infer_sport(raw, event=event, tags=tags, metadata_text=metadata_text)
     market_type, market_type_confidence = infer_market_type_with_confidence(raw, question=question, slug=slug, outcomes=outcomes, metadata_text=metadata_text)
+    parsed_terms = parse_football_market_terms(raw, question=question, slug=slug, description=description, rules=as_str(raw.get("rules")), market_type=market_type)
 
     normalized = {
         "market_id": as_str(raw.get("id") or raw.get("marketId") or raw.get("conditionId") or raw.get("condition_id")),
@@ -321,6 +325,11 @@ def normalize_market(raw: dict[str, Any], *, event: dict[str, Any] | None = None
         "tags": tags,
         "market_type": market_type,
         "market_type_confidence": market_type_confidence,
+        "pm_line": parsed_terms["pm_line"],
+        "pm_handicap": parsed_terms["pm_handicap"],
+        "pm_score_home": parsed_terms["pm_score_home"],
+        "pm_score_away": parsed_terms["pm_score_away"],
+        "pm_side": parsed_terms["pm_side"],
         "outcomes": outcomes,
         "outcomePrices": prices,
         "clobTokenIds": token_ids,
@@ -413,6 +422,8 @@ def infer_market_type_with_confidence(raw: dict[str, Any] | None = None, *, ques
 
     if _has_any_phrase(text, ("correct score", "exact score", "scoreline")):
         return "correct_score", "high"
+    if _has_any_phrase(text, ("spread:", " spread ", "handicap:", " handicap ")) or re.search(r"\([+-]\d+(?:\.\d+)?\)", text):
+        return "handicap" if "handicap" in text else "spread", "high"
     if _has_any_phrase(text, ("top goalscorer", "top goal scorer", "golden boot")):
         return "top_goalscorer", "high"
     if _has_any_phrase(text, ("both teams to score", "btts")):

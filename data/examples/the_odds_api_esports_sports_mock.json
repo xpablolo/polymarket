@@ -1,0 +1,5 @@
+[
+  {"key":"esports_cs2","group":"Esports","title":"CS2","description":"Counter-Strike 2 matches","active":true,"has_outrights":false},
+  {"key":"esports_lol","group":"Esports","title":"League of Legends","description":"LoL matches","active":true,"has_outrights":false},
+  {"key":"soccer_epl","group":"Soccer","title":"EPL","description":"English Premier League","active":true,"has_outrights":false}
+]

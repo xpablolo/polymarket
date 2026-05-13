@@ -1,0 +1,5 @@
+{"event_type":"book","asset_id":"mock_token_1","market":"mock_market","bids":[{"price":"0.40","size":"100"},{"price":"0.39","size":"50"}],"asks":[{"price":"0.42","size":"120"},{"price":"0.43","size":"60"}],"tick_size":"0.01"}
+{"event_type":"best_bid_ask","asset_id":"mock_token_1","market":"mock_market","best_bid":"0.405","best_ask":"0.421","bid_size":"90","ask_size":"110"}
+{"event_type":"price_change","market":"mock_market","price_changes":[{"asset_id":"mock_token_1","side":"BUY","price":"0.41","size":"80","best_bid":"0.41","best_ask":"0.421"},{"asset_id":"mock_token_1","side":"SELL","price":"0.425","size":"0"}]}
+{"event_type":"last_trade_price","asset_id":"mock_token_1","market":"mock_market","price":"0.415","size":"25","side":"BUY"}
+{"event_type":"mystery_event","asset_id":"mock_token_1","market":"mock_market","payload":"kept for raw preservation"}
