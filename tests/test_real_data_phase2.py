@@ -299,12 +299,15 @@ def test_deprecated_clob_client_not_used_by_principal_cli():
     assert "DEPRECATED" in (legacy_clob.__doc__ or "")
 
 
-def test_readme_documents_real_cli_commands_without_live_collect_markets_flag():
+def test_readme_documents_research_boundary_without_live_collect_markets_flag():
     readme = Path("README.md").read_text(encoding="utf-8")
 
-    assert "python3 -m pm_sports.cli collect-markets" in readme
-    assert "python3 -m pm_sports.cli collect-orderbooks" in readme
-    assert "python3 -m pm_sports.cli market-quality" in readme
-    assert "python3 -m pm_sports.cli real-data-smoke-test" in readme
+    assert "Esto es solo investigación" in readme
+    assert "No hay:" in readme
+    assert "wallet" in readme
+    assert "claves privadas" in readme
+    assert "órdenes reales" in readme
+    assert "trading real" in readme
+    assert "## Tests" not in readme
+    assert "## Comandos útiles" not in readme
     assert "collect-markets --live" not in readme
-    assert "public/read-only market data" in readme
