@@ -1,5 +1,5 @@
 {
-  "artifact_path": "/Users/pablo/Desktop/polymarket/polymarket_sports_research/data/manual_odds/football_odds_template_20260501T172744Z.csv",
+  "artifact_path": "data/manual_odds/football_odds_template_20260501T172744Z.csv",
   "command": "football-odds-template",
   "config_hash": "86c07f73cc810925",
   "created_at": "2026-05-01T17:27:44.358238+00:00",
